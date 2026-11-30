@@ -1,0 +1,199 @@
+\# Program start time:     UTC 2026.11.24 03:34:04.280
+\# Local time: EST (UTC-05:00) 2026.11.23 22:34:04.280
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay scripts/virtuoso_layout_shots.il -log results/vlayout.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x1600)
+\# Available geometry:			TL(0:0) BR(2559:1599)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        635 MB
+\# Available memory:	    458,896 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,740 MB
+\# Max mem available:	    459,016 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		3979636
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [22:34:04.075129] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 03:34:07.358
+\p > 
+\i ; Native Virtuoso layout-editor screenshots (alpha blending off, all hierarchy levels, high resolution).
+\i envSetVal("graphic" "useAlphaBlending" 'boolean nil)
+\# [22:34:07.458187] Periodic Lic check successful
+\# [22:34:07.458195] Feature usage summary:
+\# [22:34:07.458195] 111
+\t t
+\p > 
+\i drLoadDrf("/apps/cds/local/GPDK045/gpdk045/display.drf")
+\t t
+\p > 
+\i foreach(c '("bitcell" "sense_amp" "row_decoder" "column_decoder" "rw_control" "write_driver" "column_mux" "precharge" "read_latch" "bit_array" "sram_4x6")
+\i   w=deOpenCellView("sram_project" c "layout" "maskLayout" nil "r")
+\i   geSetAreaViewLevel(w w~>cellView~>bBox 0 32)
+\i   hiRedraw(w)
+\i   printf("SHOT %s %L\n" c hiExportImage(?fileName strcat("results/figures_vlayout/" c ".png") ?window w ?exportRegion 'entireDesign ?width 3600))
+\i   hiCloseWindow(w))
+\o Loading le.cxt 
+\# Current Window: window(2)
+\o Loading gpdk045/libInit.il ...
+\o 	Loading gpdk045/loadCxt.ile ... done!
+\o 	Loading context 'gpdk045' from library 'gpdk045' ... done!
+\o 	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+\o 	Loading gpdk045/gpdk045_customFilter.il ... done!
+\o 	Loading gpdk045/libInitCustomExit.il ... 
+\o 	Loading Environment Settings ...
+\o 	Loading Model Management File ...
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\# Memory report: using         334 MB, process size 2,025 MB at UTC 2026.11.24 03:34:08.238
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading UltraSim.cxt 
+\o Loading msgHandler.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+\o 
+\o   *************************************************************           
+\o   *              Cadence Design Systems, Inc.                 *           
+\o   *                                                           *           
+\o   *                    Generic 45nm PDK                       *           
+\o   *                        (gpdk045)                          *           
+\o   *                                                           *           
+\o   *************************************************************           
+\o 	
+\o 
+\o 	VERSION: 6.0 (09-September-2019)
+\o 
+\o done!
+\o Loaded gpdk045/libInit.il successfully!
+\o Loading soi.cxt 
+\o Loading vfoCmd.cxt 
+\o Loading wsp.cxt 
+\o Loading mpt.cxt 
+\o Loading vb.cxt 
+\o Loading see.cxt 
+\o Loading oi.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading nt.cxt 
+\o Loading asst.cxt 
+\o Loading simui.cxt 
+\o Loading hsm.cxt 
+\o Loading ia.cxt 
+\o Loading vca.cxt 
+\o Loading atd.cxt 
+\o Saved to 'results/figures_vlayout/bitcell.png'
+\o SHOT bitcell t
+\# Current Window: window(3)
+\# Memory report: using         507 MB, process size 2,316 MB at UTC 2026.11.24 03:34:12.298
+\o Saved to 'results/figures_vlayout/sense_amp.png'
+\o SHOT sense_amp t
+\# Current Window: window(4)
+\o Saved to 'results/figures_vlayout/row_decoder.png'
+\o SHOT row_decoder t
+\# Current Window: window(5)
+\o Saved to 'results/figures_vlayout/column_decoder.png'
+\o SHOT column_decoder t
+\# Current Window: window(6)
+\o Saved to 'results/figures_vlayout/rw_control.png'
+\o SHOT rw_control t
+\# Current Window: window(7)
+\o Saved to 'results/figures_vlayout/write_driver.png'
+\o SHOT write_driver t
+\# Current Window: window(8)
+\o Saved to 'results/figures_vlayout/column_mux.png'
+\o SHOT column_mux t
+\# Current Window: window(9)
+\# Available memory:        458,897 MB at UTC 2026.11.24 03:34:15.043
+\# Memory report: Maximum memory size now 459,331 MB at UTC 2026.11.24 03:34:15.044
+\# Thread usage report: 69 active threads, active load 1.40 at UTC 2026.11.24 03:34:15.044
+\o Saved to 'results/figures_vlayout/precharge.png'
+\o SHOT precharge t
+\# Current Window: window(10)
+\o Saved to 'results/figures_vlayout/read_latch.png'
+\o SHOT read_latch t
+\# Current Window: window(11)
+\o Saved to 'results/figures_vlayout/bit_array.png'
+\o SHOT bit_array t
+\# Current Window: window(12)
+\o Saved to 'results/figures_vlayout/sram_4x6.png'
+\o SHOT sram_4x6 t
+\t ("bitcell" "sense_amp" "row_decoder" "column_decoder" "rw_control"
+\t     "write_driver" "column_mux" "precharge" "read_latch" "bit_array"
+\t     "sram_4x6"
+\t )
+\p > 
+\i exit()
+\o 
+\# Lic Summary:
+\# [22:34:19.495306] Cdslmd servers: ece-itop-licsvr
+\# [22:34:19.495315] Feature usage summary:
+\# [22:34:19.495315] 111
+\# Memory report: on exit            442 MB, process size 2,248 MB at UTC 2026.11.24 03:34:19.495
+\# Memory report: peak usage         507 MB, process size 2,316 MB

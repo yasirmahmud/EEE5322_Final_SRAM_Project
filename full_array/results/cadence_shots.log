@@ -1,0 +1,819 @@
+\# Program start time:     UTC 2026.11.24 06:33:39.909
+\# Local time: EST (UTC-05:00) 2026.11.24 01:33:39.909
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/scripts/cadence_shots_generated.il -log /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x1600)
+\# Available geometry:			TL(0:0) BR(2559:1599)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        631 MB
+\# Available memory:	    362,913 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,744 MB
+\# Max mem available:	    363,033 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		492694
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [01:33:39.075161] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 06:33:43.674
+\p > 
+\i lc=cdfCreateUserLibCDF(ddGetObj("gpdk045")) lc->instDisplayMode="instName" lc->paramDisplayMode="parameter"
+\# [01:33:43.298081] Periodic Lic check successful
+\# [01:33:43.298145] Feature usage summary:
+\# [01:33:43.298146] 111
+\o Loading cdf.cxt 
+\o Loading gpdk045/libInit.il ...
+\o 	Loading gpdk045/loadCxt.ile ... done!
+\o 	Loading context 'gpdk045' from library 'gpdk045' ... done!
+\o 	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+\o 	Loading gpdk045/gpdk045_customFilter.il ... done!
+\o 	Loading gpdk045/libInitCustomExit.il ... 
+\o 	Loading Environment Settings ...
+\o 	Loading Model Management File ...
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\# Memory report: using         383 MB, process size 2,190 MB at UTC 2026.11.24 06:33:45.215
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading UltraSim.cxt 
+\o Loading msgHandler.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+\o 
+\o   *************************************************************           
+\o   *              Cadence Design Systems, Inc.                 *           
+\o   *                                                           *           
+\o   *                    Generic 45nm PDK                       *           
+\o   *                        (gpdk045)                          *           
+\o   *                                                           *           
+\o   *************************************************************           
+\o 	
+\o 
+\o 	VERSION: 6.0 (09-September-2019)
+\o 
+\o done!
+\o Loaded gpdk045/libInit.il successfully!
+\t "parameter"
+\p > 
+\i foreach(c (list "nmos1v" "pmos1v") cc=cdfCreateUserCellCDF(ddGetObj("gpdk045" c)) cc->paramLabelSet="w l" cc->modelLabelSet="" cc->opPointLabelSet="")
+\t ("nmos1v" "pmos1v")
+\p > 
+\i w=deOpenCellView("sram_project" "inv" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(2)
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading simui.cxt 
+\o Loading hsm.cxt 
+\t t
+\p > 
+\i printf("IMG inv_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/inv_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/inv_schematic.png'
+\o IMG inv_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "inv" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(3)
+\t t
+\p > 
+\i printf("IMG inv_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/inv_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/inv_symbol.png'
+\o IMG inv_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand2" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(4)
+\t t
+\p > 
+\i printf("IMG nand2_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/nand2_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/nand2_schematic.png'
+\o IMG nand2_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand2" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(5)
+\t t
+\p > 
+\i printf("IMG nand2_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/nand2_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/nand2_symbol.png'
+\o IMG nand2_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand3" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(6)
+\t t
+\p > 
+\i printf("IMG nand3_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/nand3_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/nand3_schematic.png'
+\o IMG nand3_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand3" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(7)
+\t t
+\p > 
+\i printf("IMG nand3_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/nand3_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/nand3_symbol.png'
+\o IMG nand3_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "and3" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(8)
+\t t
+\p > 
+\i printf("IMG and3_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/and3_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/and3_schematic.png'
+\o IMG and3_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "and3" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(9)
+\t t
+\p > 
+\i printf("IMG and3_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/and3_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/and3_symbol.png'
+\o IMG and3_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "tg" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(10)
+\t t
+\p > 
+\i printf("IMG tg_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/tg_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/tg_schematic.png'
+\o IMG tg_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "tg" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(11)
+\t t
+\p > 
+\i printf("IMG tg_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/tg_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/tg_symbol.png'
+\o IMG tg_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bitcell" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(12)
+\t t
+\p > 
+\i printf("IMG bitcell_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/bitcell_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/bitcell_schematic.png'
+\o IMG bitcell_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bitcell" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(13)
+\t t
+\p > 
+\i printf("IMG bitcell_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/bitcell_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/bitcell_symbol.png'
+\o IMG bitcell_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "row_decoder" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(14)
+\t t
+\p > 
+\i printf("IMG row_decoder_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/row_decoder_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/row_decoder_schematic.png'
+\o IMG row_decoder_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "row_decoder" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(15)
+\t t
+\p > 
+\i printf("IMG row_decoder_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/row_decoder_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/row_decoder_symbol.png'
+\o IMG row_decoder_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_decoder" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(16)
+\t t
+\p > 
+\i printf("IMG column_decoder_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/column_decoder_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/column_decoder_schematic.png'
+\o IMG column_decoder_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_decoder" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(17)
+\t t
+\p > 
+\i printf("IMG column_decoder_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/column_decoder_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/column_decoder_symbol.png'
+\o IMG column_decoder_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "rw_control" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(18)
+\t t
+\p > 
+\i printf("IMG rw_control_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/rw_control_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/rw_control_schematic.png'
+\o IMG rw_control_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "rw_control" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Available memory:        363,342 MB at UTC 2026.11.24 06:33:50.086
+\# Memory report: Maximum memory size now 363,770 MB at UTC 2026.11.24 06:33:50.086
+\# Thread usage report: 69 active threads, active load 1.40 at UTC 2026.11.24 06:33:50.086
+\# Current Window: window(19)
+\t t
+\p > 
+\i printf("IMG rw_control_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/rw_control_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/rw_control_symbol.png'
+\o IMG rw_control_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "write_driver" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(20)
+\t t
+\p > 
+\i printf("IMG write_driver_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/write_driver_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/write_driver_schematic.png'
+\o IMG write_driver_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "write_driver" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(21)
+\t t
+\p > 
+\i printf("IMG write_driver_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/write_driver_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/write_driver_symbol.png'
+\o IMG write_driver_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_mux" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(22)
+\t t
+\p > 
+\i printf("IMG column_mux_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/column_mux_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/column_mux_schematic.png'
+\o IMG column_mux_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_mux" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(23)
+\t t
+\p > 
+\i printf("IMG column_mux_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/column_mux_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/column_mux_symbol.png'
+\o IMG column_mux_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge_unit" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(24)
+\t t
+\p > 
+\i printf("IMG precharge_unit_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/precharge_unit_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/precharge_unit_schematic.png'
+\o IMG precharge_unit_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge_unit" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(25)
+\t t
+\p > 
+\i printf("IMG precharge_unit_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/precharge_unit_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/precharge_unit_symbol.png'
+\o IMG precharge_unit_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(26)
+\t t
+\p > 
+\i printf("IMG precharge_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/precharge_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/precharge_schematic.png'
+\o IMG precharge_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(27)
+\t t
+\p > 
+\i printf("IMG precharge_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/precharge_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/precharge_symbol.png'
+\o IMG precharge_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sense_amp" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(28)
+\t t
+\p > 
+\i printf("IMG sense_amp_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/sense_amp_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/sense_amp_schematic.png'
+\o IMG sense_amp_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sense_amp" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(29)
+\t t
+\p > 
+\i printf("IMG sense_amp_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/sense_amp_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/sense_amp_symbol.png'
+\o IMG sense_amp_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "read_latch" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(30)
+\t t
+\p > 
+\i printf("IMG read_latch_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/read_latch_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 2.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/read_latch_schematic.png'
+\o IMG read_latch_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "read_latch" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(31)
+\t t
+\p > 
+\i printf("IMG read_latch_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/read_latch_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/read_latch_symbol.png'
+\o IMG read_latch_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bit_array" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(32)
+\t t
+\p > 
+\i printf("IMG bit_array_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/bit_array_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 3.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/bit_array_schematic.png'
+\o IMG bit_array_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bit_array" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(33)
+\t t
+\p > 
+\i printf("IMG bit_array_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/bit_array_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/bit_array_symbol.png'
+\o IMG bit_array_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sram_4x6" "schematic" "schematic" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(34)
+\t t
+\p > 
+\i printf("IMG sram_4x6_schematic %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/sram_4x6_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 3.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/sram_4x6_schematic.png'
+\o IMG sram_4x6_schematic t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sram_4x6" "symbol" "schematicSymbol" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil) hiRedraw(w)
+\# Current Window: window(35)
+\t t
+\p > 
+\i printf("IMG sram_4x6_symbol %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/sram_4x6_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 1.0 ?bgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil))))
+\o Saved to 'results/cadence_shots/sram_4x6_symbol.png'
+\o IMG sram_4x6_symbol t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "inv" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(36)
+\o Loading soi.cxt 
+\o Loading vfoCmd.cxt 
+\o Loading wsp.cxt 
+\o Loading mpt.cxt 
+\o Loading ia.cxt 
+\o Loading vca.cxt 
+\o Loading atd.cxt 
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG inv_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/inv_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/inv_layout.png'
+\o IMG inv_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand2" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(37)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG nand2_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/nand2_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\# Memory report: using         484 MB, process size 2,293 MB at UTC 2026.11.24 06:33:55.269
+\o Saved to 'results/cadence_shots/nand2_layout.png'
+\o IMG nand2_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand3" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(38)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG nand3_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/nand3_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/nand3_layout.png'
+\o IMG nand3_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "and3" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(39)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG and3_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/and3_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/and3_layout.png'
+\o IMG and3_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "tg" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(40)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG tg_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/tg_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/tg_layout.png'
+\o IMG tg_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bitcell" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(41)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG bitcell_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/bitcell_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/bitcell_layout.png'
+\o IMG bitcell_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "row_decoder" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(42)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG row_decoder_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/row_decoder_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/row_decoder_layout.png'
+\o IMG row_decoder_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_decoder" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(43)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG column_decoder_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/column_decoder_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/column_decoder_layout.png'
+\o IMG column_decoder_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "rw_control" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(44)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG rw_control_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/rw_control_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/rw_control_layout.png'
+\o IMG rw_control_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "write_driver" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(45)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG write_driver_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/write_driver_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/write_driver_layout.png'
+\o IMG write_driver_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_mux" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(46)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG column_mux_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/column_mux_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/column_mux_layout.png'
+\o IMG column_mux_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge_unit" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(47)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG precharge_unit_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/precharge_unit_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/precharge_unit_layout.png'
+\o IMG precharge_unit_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(48)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG precharge_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/precharge_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/precharge_layout.png'
+\o IMG precharge_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sense_amp" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(49)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG sense_amp_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/sense_amp_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/sense_amp_layout.png'
+\o IMG sense_amp_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "read_latch" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(50)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG read_latch_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/read_latch_layout.png" ?window w ?exportRegion 'entireDesign ?width 2400))
+\o Saved to 'results/cadence_shots/read_latch_layout.png'
+\o IMG read_latch_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bit_array" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(51)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG bit_array_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/bit_array_layout.png" ?window w ?exportRegion 'entireDesign ?width 4000))
+\o Saved to 'results/cadence_shots/bit_array_layout.png'
+\o IMG bit_array_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sram_4x6" "layout" "maskLayout" nil "r") drLoadDrf("cadence_display/bright_schematic.drf" nil) drLoadDrf("cadence_display/bright_layout.drf" nil)
+\# Current Window: window(52)
+\t t
+\p > 
+\i geSetAreaViewLevel(w w~>cellView~>bBox 0 32) hiRedraw(w)
+\t t
+\p > 
+\i printf("IMG sram_4x6_layout %L\n" hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_shots/sram_4x6_layout.png" ?window w ?exportRegion 'entireDesign ?width 4000))
+\o Saved to 'results/cadence_shots/sram_4x6_layout.png'
+\o IMG sram_4x6_layout t
+\t t
+\p > 
+\i hiCloseWindow(w)
+\t t
+\p > 
+\i exit()
+\o 
+\# Lic Summary:
+\# [01:34:10.517467] Cdslmd servers: ece-itop-licsvr
+\# [01:34:10.517480] Feature usage summary:
+\# [01:34:10.517480] 111
+\# Memory report: on exit            464 MB, process size 2,271 MB at UTC 2026.11.24 06:34:10.517
+\# Memory report: peak usage         517 MB, process size 2,293 MB

@@ -1,0 +1,52 @@
+; All transient figures for the report (large fonts, thick traces). Output: results/viva2/
+load("scripts/viva_common.il")
+procedure(S1(n) list(list(n) list(n)))
+procedure(fig(psf name groups w h xl)
+  let((win) openResults(psf) selectResult('tran)
+    win=awvCreatePlotWindow() plotStrips(win groups) awvSetDisplayMode(win "strip")
+    when(xl awvSetXLimit(win xl)) shot(win name w h) win))
+procedure(delta(psf name trig resp tedge redge t0 th xl xh)
+  let((win a b) openResults(psf) selectResult('tran)
+    win=awvCreatePlotWindow()
+    awvPlotWaveform(win list(v(car(trig)) v(car(resp))) ?expr list(cadr(trig) cadr(resp)) ?lineThickness list("extraThick" "extraThick"))
+    awvSetXLimit(win list(xl xh))
+    a=cross(clip(v(car(trig)) t0-1n t0+3n) th 1 tedge) b=cross(clip(v(car(resp)) t0-1n t0+15n) th 1 redge)
+    awvPlaceAMarker(win 1 a th ?positionMode "xy") awvPlaceBMarker(win 2 b th ?positionMode "xy")
+    printf("MEAS %s %.5g ps\n" name (b-a)*1e12) shot(win name w0 h0)))
+w0=1400 h0=850
+; ---- single 6T cell
+fig("../sram_cell/results/write_nominal/psf" "cell_write" mapcar('S1 '("WL" "BL" "BL_bar" "Q" "Q_bar")) 1400 1150 list(0 400n))
+delta("../sram_cell/results/write_nominal/psf" "cell_write_delta" '("BL" "BL") '("Q" "Q") "either" "either" 100n 0.55 99.9n 100.3n)
+; ---- logic and blocks (unit tests)
+fig("results/unit_nand3/psf" "nand3_sim" mapcar('S1 '("A" "B" "E" "Y")) 1400 1000 nil)
+fig("results/unit_row_decoder/psf" "rowdec_sim" mapcar('S1 '("EN" "R1" "R0" "WL0" "WL1" "WL2" "WL3")) 1400 1500 nil)
+fig("results/unit_column_decoder/psf" "coldec_sim" append(list(list('("C2" "C1" "C0") '("C2" "C1" "C0"))) mapcar('S1 '("CS0" "CS1" "CS2" "CS3" "CS4" "CS5"))) 1400 1600 nil)
+fig("results/unit_rw_control/psf" "rw_in" mapcar('S1 '("CLK2" "CLK1" "WR" "RD" "C2" "C1")) 1400 1350 nil)
+fig("results/unit_rw_control/psf" "rw_out" mapcar('S1 '("PCB" "WEN" "REN" "ROWEN")) 1400 1350 nil)
+fig("results/unit_sense_amp/psf" "sense_sim" list(S1("RE") list('("BIT" "BIT_bar") '("BIT" "BIT_bar")) S1("AMP_OUT")) 1400 1000 nil)
+; ---- full array, timing run (cell 0,0)
+fig("results/array_timing/psf" "write_path" list(S1("CLK1") list('("WR") '("WR")) S1("DIN") list('("Xchip.WEN") '("WEN")) list('("Xchip.GBL" "Xchip.GBLB") '("GBL" "GBLB")) list('("Xchip.XMEM.Q0_0") '("Q00"))) 1400 1350 nil)
+fig("results/array_timing/psf" "internal" list(S1("CLK1") list('("Xchip.WL0") '("WL0")) list('("Xchip.BL0" "Xchip.BLB0") '("BL0" "BLB0")) list('("Xchip.XMEM.Q0_0" "Xchip.XMEM.QB0_0") '("Q00" "QB00")) list('("Xchip.SENSE") '("SENSE")) S1("DOUT")) 1400 1350 nil)
+tall="results/array_timing_all/psf"
+delta(tall "d_write1" '("CLK1" "CLK1") '("Xchip.XMEM.Q0_5" "Q05") "rising" "rising" 1020n 0.55 1019.8n 1020.9n)
+delta(tall "d_read1" '("CLK1" "CLK1") '("DOUT" "DOUT") "rising" "rising" 1070n 0.55 1069.8n 1070.9n)
+delta(tall "d_write0" '("CLK1" "CLK1") '("Xchip.XMEM.Q0_5" "Q05") "rising" "falling" 1120n 0.55 1119.8n 1120.9n)
+delta(tall "d_read0" '("CLK1" "CLK1") '("DOUT" "DOUT") "rising" "falling" 1170n 0.55 1169.8n 1170.9n)
+fig(tall "timing_cell05" list(S1("CLK2") S1("CLK1") list('("WR" "RD") '("WR" "RD")) S1("DIN") list('("Xchip.XMEM.Q0_5") '("Q05")) S1("DOUT")) 1400 1250 list(1000n 1200n))
+; precharge 10-90
+openResults("results/array_timing/psf") selectResult('tran)
+win=awvCreatePlotWindow()
+awvPlotWaveform(win list(v("Xchip.BLB0") v("Xchip.BL0") v("CLK2")) ?expr list("BLB0" "BL0" "CLK2") ?lineThickness list("extraThick" "extraThick" "extraThick"))
+awvSetXLimit(win list(51.8n 53.2n))
+a=cross(clip(v("Xchip.BLB0") 51n 62n) 0.11 1 "rising") b=cross(clip(v("Xchip.BLB0") 51n 62n) 0.99 1 "rising")
+awvPlaceAMarker(win 1 a 0.11 ?positionMode "xy") awvPlaceBMarker(win 1 b 0.99 ?positionMode "xy")
+printf("MEAS precharge %.5g ps\n" (b-a)*1e12) shot(win "precharge" 1400 850)
+; ---- nominal full-array run: storage of every cell, readback scans, protection cycles
+psf="results/array_tt_27/psf"
+for(r 0 3
+  fig(psf sprintf(nil "storage_row%d" r) mapcar(lambda((c) list(list(sprintf(nil "Xchip.XMEM.Q%d_%d" r c)) list(sprintf(nil "Q%d%d" r c)))) '(0 1 2 3 4 5)) 1400 1250 list(-10n 12210n)))
+foreach(z list(list("ones" 1190n 2410n) list("zeros" 4790n 6010n) list("mixed" 8390n 9610n))
+  fig(psf strcat("read_" car(z)) list(S1("RD") list('("R1" "R0") '("R1" "R0")) list('("C2" "C1" "C0") '("C2" "C1" "C0")) S1("DOUT")) 1400 1050 list(cadr(z) caddr(z))))
+fig(psf "protection" list(S1("CLK2") S1("CLK1") S1("WR") S1("RD") list('("C2" "C1") '("C2" "C1")) list('("Xchip.ROWEN") '("ROWEN"))) 1400 1250 list(10790n 12210n))
+; ---- example timing: see scripts/viva_example2.il
+exit()

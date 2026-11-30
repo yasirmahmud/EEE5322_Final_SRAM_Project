@@ -1,0 +1,178 @@
+\# Program start time:     UTC 2026.11.24 04:04:33.649
+\# Local time: EST (UTC-05:00) 2026.11.23 23:04:33.649
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay scripts/viva_example2.il -log results/viva2/example.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x1600)
+\# Available geometry:			TL(0:0) BR(2559:1599)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        632 MB
+\# Available memory:	    457,025 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,744 MB
+\# Max mem available:	    457,145 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		4034789
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [23:04:33.075129] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 04:04:36.266
+\p > 
+\i ; Example timing in the style of the project slides (bit Q12): one ViVA window, 8 strips, X markers at the
+\# [23:04:36.328465] Periodic Lic check successful
+\# [23:04:36.328579] Feature usage summary:
+\# [23:04:36.328579] 111
+\i ; CLK1 50% crossings of the four accesses.  Output: results/viva2/example.png (saved by ViVA, not modified).
+\i load("scripts/viva_common.il")
+\t t
+\p > 
+\i procedure(S1(n) list(list(n) list(n)))
+\t S1
+\p > 
+\i openResults("results/array_example/psf") selectResult('tran)
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading oasis.cxt 
+\o Loading vdsil.cxt 
+\# Memory report: using         526 MB, process size 2,267 MB at UTC 2026.11.24 04:04:39.410
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading simui.cxt 
+\o Loading viva.cxt 
+\t stdobj@0x3e41ce78
+\p > 
+\i win=awvCreatePlotWindow()
+\# Current Window: window(2)
+\# Current Window: window(3)
+\t window:3
+\p > 
+\i plotStrips(win list(list('("CLK2" "CLK1") '("CLK2" "CLK1")) list('("WR" "RD") '("WR" "RD")) S1("DIN")
+\i   list('("R1" "R0") '("R1" "R0")) list('("C2" "C1" "C0") '("C2" "C1" "C0"))
+\i   list('("Xchip.WEN" "Xchip.REN") '("WEN" "REN")) list('("Xchip.XMEM.Q1_2" "Xchip.XMEM.Q1_1") '("Q12" "Q11")) S1("DOUT")))
+\# Memory report: using       1,184 MB, process size 7,133 MB at UTC 2026.11.24 04:04:41.487
+\t ((("CLK2" "CLK1") 
+\t 	("CLK2" "CLK1")
+\t     ) 
+\t     (("WR" "RD") 
+\t 	("WR" "RD")
+\t     ) 
+\t     (("DIN") 
+\t 	("DIN")
+\t     ) 
+\t     (("R1" "R0") 
+\t 	("R1" "R0")
+\t     ) 
+\t     (("C2" "C1" "C0") 
+\t 	("C2" "C1" "C0")
+\t     )
+\t     (("Xchip.WEN" "Xchip.REN") 
+\t 	("WEN" "REN")
+\t     ) 
+\t     (("Xchip.XMEM.Q1_2" "Xchip.XMEM.Q1_1") 
+\t 	("Q12" "Q11")
+\t     ) 
+\t     (("DOUT") 
+\t 	("DOUT")
+\t     )
+\t )
+\p > 
+\i awvSetDisplayMode(win "strip") awvSetXLimit(win list(0 250n))
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\t t
+\p > 
+\i foreach(z list(list(70n "Xchip.XMEM.Q1_2" "rising" "write 1") list(120n "DOUT" "rising" "read 1") list(170n "Xchip.XMEM.Q1_2" "falling" "write 0") list(220n "DOUT" "falling" "read 0"))
+\i   let((a b) a=cross(clip(v("CLK1") car(z)-1n car(z)+3n) 0.55 1 "rising") b=cross(clip(v(cadr(z)) car(z)-1n car(z)+15n) 0.55 1 caddr(z))
+\i     awvPlaceXMarker(win a ?label cadddr(z)) printf("EX %s %.2f ps\n" cadddr(z) (b-a)*1e12)))
+\o EX write 1 415.33 ps
+\o EX read 1 387.48 ps
+\o EX write 0 218.34 ps
+\o EX read 0 385.17 ps
+\t ((7e-08 "Xchip.XMEM.Q1_2" "rising" "write 1") 
+\t     (1.2e-07 "DOUT" "rising" "read 1") 
+\t     (1.7e-07 "Xchip.XMEM.Q1_2" "falling" "write 0") 
+\t     (2.2e-07 "DOUT" "falling" "read 0")
+\t )
+\p > 
+\i awvPlaceXMarker(win 400n ?label " ")   ; inactive marker outside the range so no intercept values are shown
+\t "vertMarker[1.1.5]"
+\p > 
+\i shot(win "example" 2000 2400)
+\# Available memory:        456,986 MB at UTC 2026.11.24 04:04:44.498
+\# Memory report: Maximum memory size now 458,176 MB at UTC 2026.11.24 04:04:44.498
+\# Thread usage report: 69 active threads, active load 1.40 at UTC 2026.11.24 04:04:44.498
+\o IMG example ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/example.png")
+\t t
+\p > 
+\i exit()
+\o 
+\# Current Window: window(2)
+\# Lic Summary:
+\# [23:04:46.257762] Cdslmd servers: ece-itop-licsvr
+\# [23:04:46.257778] Feature usage summary:
+\# [23:04:46.257779] 111
+\# [23:04:46.257779] Virtuoso_ADE_Explorer
+\# Memory report: on exit          1,190 MB, process size 7,139 MB at UTC 2026.11.24 04:04:46.782
+\# Memory report: peak usage       1,190 MB, process size 7,139 MB

@@ -1,0 +1,326 @@
+\# Program start time:     UTC 2026.11.24 04:02:04.674
+\# Local time: EST (UTC-05:00) 2026.11.23 23:02:04.674
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/scripts/cadence_drclvs_generated.il -log /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_drclvs.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:100 (3800x4100)
+\# Available geometry:			TL(0:0) BR(3799:4099)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        618 MB
+\# Available memory:	    457,706 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,757 MB
+\# Max mem available:	    457,826 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		4030476
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [23:02:04.075097] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,924 MB at UTC 2026.11.24 04:02:07.268
+\p > 
+\i w=view("results/physical/sram_4x6/drc.log" list(20:20 580:254) "DRC sram_4x6")
+\# [23:02:07.325936] Periodic Lic check successful
+\# [23:02:07.326018] Feature usage summary:
+\# [23:02:07.326019] 111
+\# Current Window: window(2)
+\t window:2
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/sram_4x6/lvs_report.txt.cls" list(600:20 1240:520) "LVS sram_4x6")
+\# Current Window: window(3)
+\t window:3
+\p > 
+\i hiGoToLine(w 392 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/bitcell/drc.log" list(1260:20 1820:254) "DRC bitcell")
+\# Current Window: window(4)
+\t window:4
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/bitcell/lvs_report.txt.cls" list(1840:20 2480:492) "LVS bitcell")
+\# Current Window: window(5)
+\t window:5
+\p > 
+\i hiGoToLine(w 390 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/sense_amp/drc.log" list(2500:20 3060:254) "DRC sense_amp")
+\# Current Window: window(6)
+\t window:6
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/sense_amp/lvs_report.txt.cls" list(3080:20 3720:492) "LVS sense_amp")
+\# Current Window: window(7)
+\t window:7
+\p > 
+\i hiGoToLine(w 390 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/row_decoder/drc.log" list(20:640 580:874) "DRC row_decoder")
+\# Current Window: window(8)
+\t window:8
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/row_decoder/lvs_report.txt.cls" list(600:640 1240:1126) "LVS row_decoder")
+\# Current Window: window(9)
+\t window:9
+\p > 
+\i hiGoToLine(w 391 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/column_decoder/drc.log" list(1260:640 1820:874) "DRC column_decoder")
+\# Current Window: window(10)
+\t window:10
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/column_decoder/lvs_report.txt.cls" list(1840:640 2480:1126) "LVS column_decoder")
+\# Current Window: window(11)
+\t window:11
+\p > 
+\i hiGoToLine(w 391 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/rw_control/drc.log" list(2500:640 3060:874) "DRC rw_control")
+\# Current Window: window(12)
+\t window:12
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/rw_control/lvs_report.txt.cls" list(3080:640 3720:1126) "LVS rw_control")
+\# Current Window: window(13)
+\t window:13
+\p > 
+\i hiGoToLine(w 391 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/write_driver/drc.log" list(20:1260 580:1494) "DRC write_driver")
+\# Current Window: window(14)
+\t window:14
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/write_driver/lvs_report.txt.cls" list(600:1260 1240:1732) "LVS write_driver")
+\# Current Window: window(15)
+\t window:15
+\p > 
+\i hiGoToLine(w 390 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/column_mux/drc.log" list(1260:1260 1820:1494) "DRC column_mux")
+\# Current Window: window(16)
+\t window:16
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/column_mux/lvs_report.txt.cls" list(1840:1260 2480:1732) "LVS column_mux")
+\# Current Window: window(17)
+\t window:17
+\p > 
+\i hiGoToLine(w 390 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/bit_array/drc.log" list(2500:1260 3060:1494) "DRC bit_array")
+\# Current Window: window(18)
+\t window:18
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/bit_array/lvs_report.txt.cls" list(3080:1260 3720:1746) "LVS bit_array")
+\# Current Window: window(19)
+\t window:19
+\p > 
+\i hiGoToLine(w 391 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/precharge/drc.log" list(20:1880 580:2114) "DRC precharge")
+\# Current Window: window(20)
+\t window:20
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/precharge/lvs_report.txt.cls" list(600:1880 1240:2324) "LVS precharge")
+\# Current Window: window(21)
+\t window:21
+\p > 
+\i hiGoToLine(w 389 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 367 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/read_latch/drc.log" list(1260:1880 1820:2114) "DRC read_latch")
+\# Current Window: window(22)
+\t window:22
+\p > 
+\i hiGoToLine(w 612 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 608 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i w=view("results/physical/read_latch/lvs_report.txt.cls" list(1840:1880 2480:2352) "LVS read_latch")
+\# Current Window: window(23)
+\t window:23
+\p > 
+\i hiGoToLine(w 390 ?align 'bottom ?forceAlign t ?highlight nil)
+\t t
+\p > 
+\i hiGoToLine(w 366 ?highlight t ?forceAlign nil)
+\t t
+\p > 
+\i sh("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/scripts/x_capture.sh /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/cadence_drclvs 'DRC sram_4x6' 'LVS sram_4x6' 'DRC bitcell' 'LVS bitcell' 'DRC sense_amp' 'LVS sense_amp' 'DRC row_decoder' 'LVS row_decoder' 'DRC column_decoder' 'LVS column_decoder' 'DRC rw_control' 'LVS rw_control' 'DRC write_driver' 'LVS write_driver' 'DRC column_mux' 'LVS column_mux' 'DRC bit_array' 'LVS bit_array' 'DRC precharge' 'LVS precharge' 'DRC read_latch' 'LVS read_latch' &")
+\t t
+\p > 
+\i hiRegTimer("exit()" 900)
+\t t
+\p > 
+\# Replay complete, returning to interactive mode at UTC 2026.11.24 04:02:07.918
+\# Available memory:        457,690 MB at UTC 2026.11.24 04:02:15.114
+\# Memory report: Maximum memory size now 457,949 MB at UTC 2026.11.24 04:02:15.114
+\# Thread usage report: 69 active threads, active load 1.40 at UTC 2026.11.24 04:02:15.114
+\o 
+\# Current Window: window(22)
+\# Current Window: window(21)
+\# Current Window: window(20)
+\# Current Window: window(19)
+\# Current Window: window(18)
+\# Current Window: window(17)
+\# Current Window: window(16)
+\# Current Window: window(15)
+\# Current Window: window(14)
+\# Current Window: window(13)
+\# Current Window: window(12)
+\# Current Window: window(11)
+\# Current Window: window(10)
+\# Current Window: window(9)
+\# Current Window: window(8)
+\# Current Window: window(7)
+\# Current Window: window(6)
+\# Current Window: window(5)
+\# Current Window: window(4)
+\# Current Window: window(3)
+\# Current Window: window(2)
+\# Lic Summary:
+\# [23:03:40.163451] Cdslmd servers: ece-itop-licsvr
+\# [23:03:40.163465] Feature usage summary:
+\# [23:03:40.163465] 111
+\# Memory report: on exit            259 MB, process size 1,956 MB at UTC 2026.11.24 04:03:40.163
+\# Memory report: peak usage         259 MB, process size 2,030 MB

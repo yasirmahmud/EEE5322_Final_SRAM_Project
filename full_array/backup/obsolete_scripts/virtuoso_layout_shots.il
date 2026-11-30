@@ -1,0 +1,10 @@
+; Native Virtuoso layout-editor screenshots (alpha blending off, all hierarchy levels, high resolution).
+envSetVal("graphic" "useAlphaBlending" 'boolean nil)
+drLoadDrf("/apps/cds/local/GPDK045/gpdk045/display.drf")
+foreach(c '("bitcell" "sense_amp" "row_decoder" "column_decoder" "rw_control" "write_driver" "column_mux" "precharge" "read_latch" "bit_array" "sram_4x6")
+  w=deOpenCellView("sram_project" c "layout" "maskLayout" nil "r")
+  geSetAreaViewLevel(w w~>cellView~>bBox 0 32)
+  hiRedraw(w)
+  printf("SHOT %s %L\n" c hiExportImage(?fileName strcat("results/figures_vlayout/" c ".png") ?window w ?exportRegion 'entireDesign ?width 3600))
+  hiCloseWindow(w))
+exit()

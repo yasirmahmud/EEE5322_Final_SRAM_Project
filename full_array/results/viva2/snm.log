@@ -1,0 +1,140 @@
+\# Program start time:     UTC 2026.11.24 03:30:38.914
+\# Local time: EST (UTC-05:00) 2026.11.23 22:30:38.914
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay scripts/viva_snm.il -log results/viva2/snm.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x2600)
+\# Available geometry:			TL(0:0) BR(2559:2599)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        620 MB
+\# Available memory:	    458,948 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,755 MB
+\# Max mem available:	    459,069 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		3970204
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [22:30:38.075153] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 03:30:41.261
+\p > 
+\i load("scripts/viva_common.il")
+\# [22:30:41.320938] Periodic Lic check successful
+\# [22:30:41.321011] Feature usage summary:
+\# [22:30:41.321016] 111
+\t t
+\p > 
+\i procedure(snm(dir name x y s w1lab w2lab mode)
+\i   let((win w1 w2)
+\i     openResults(strcat("../sram_cell/results/" dir "/psf")) selectResult('dc)
+\i     if(mode=="read" then
+\i       w1=v("VOUT") w2=drCreateWaveform(drGetWaveformYVec(w1) drGetWaveformXVec(w1))
+\i     else
+\i       w1=v("VOUT1") w2=drCreateWaveform(drGetWaveformYVec(v("VOUT2")) drGetWaveformXVec(v("VOUT2"))))
+\i     win=awvCreatePlotWindow()
+\i     awvPlotWaveform(win list(w1 w2) ?expr list(w1lab w2lab) ?lineThickness list("extraThick" "extraThick"))
+\i     awvSetXLimit(win list(-0.35 1.55))
+\i     awvPlaceAMarker(win 1 x y ?positionMode "xy") awvPlaceBMarker(win 2 x+s y+s ?positionMode "xy")
+\i     shot(win name 1200 1100)))
+\t snm
+\p > 
+\i snm("read_snm_final" "snm_read" 0.8345333 0.2421401 0.2235818 "VTC" "mirror" "read")
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading oasis.cxt 
+\o Loading vdsil.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\# Memory report: using         364 MB, process size 2,105 MB at UTC 2026.11.24 03:30:42.176
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading simui.cxt 
+\o Loading viva.cxt 
+\# Current Window: window(2)
+\# Current Window: window(3)
+\o IMG snm_read ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/snm_read.png")
+\t t
+\p > 
+\i snm("read_snm_default" "snm_read_default" 0.2856333 0.8407703 0.2152539 "VTC" "mirror" "read")
+\# Current Window: window(4)
+\o IMG snm_read_default ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/snm_read_default.png")
+\t t
+\p > 
+\i snm("write_snm_final" "snm_write" 0.0 0.1148160 0.5135739 "VTC1" "VTC2" "write")
+\# Current Window: window(5)
+\o IMG snm_write ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/snm_write.png")
+\t t
+\p > 
+\i exit()
+\# Memory report: using         966 MB, process size 6,915 MB at UTC 2026.11.24 03:30:45.004
+\o 
+\# Current Window: window(4)
+\# Current Window: window(3)
+\# Current Window: window(2)
+\# Lic Summary:
+\# [22:30:46.018354] Cdslmd servers: ece-itop-licsvr
+\# [22:30:46.018369] Feature usage summary:
+\# [22:30:46.018370] 111
+\# [22:30:46.018370] Virtuoso_ADE_Explorer
+\# Memory report: on exit            966 MB, process size 6,915 MB at UTC 2026.11.24 03:30:46.018
+\# Memory report: peak usage         966 MB, process size 6,915 MB

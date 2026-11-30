@@ -1,0 +1,2428 @@
+{
+  "pass": true,
+  "operations": 268,
+  "reads": 168,
+  "writes": 72,
+  "internal_nodes_observed": false,
+  "bitline_load": "intrinsic extracted devices",
+  "output_load_fF": 10,
+  "rows": [
+    {
+      "operation": 0,
+      "kind": "write",
+      "phase": "ones",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.582554913251907e-07,
+      "pass": true
+    },
+    {
+      "operation": 1,
+      "kind": "write",
+      "phase": "ones",
+      "address": 1,
+      "expected_bit": 1,
+      "DOUT_V": 1.5939739024776544e-07,
+      "pass": true
+    },
+    {
+      "operation": 2,
+      "kind": "write",
+      "phase": "ones",
+      "address": 2,
+      "expected_bit": 1,
+      "DOUT_V": 1.583066458233377e-07,
+      "pass": true
+    },
+    {
+      "operation": 3,
+      "kind": "write",
+      "phase": "ones",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.583005658730197e-07,
+      "pass": true
+    },
+    {
+      "operation": 4,
+      "kind": "write",
+      "phase": "ones",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.5828323781841086e-07,
+      "pass": true
+    },
+    {
+      "operation": 5,
+      "kind": "write",
+      "phase": "ones",
+      "address": 5,
+      "expected_bit": 1,
+      "DOUT_V": 1.591096184798316e-07,
+      "pass": true
+    },
+    {
+      "operation": 6,
+      "kind": "write",
+      "phase": "ones",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.5591441005557797e-07,
+      "pass": true
+    },
+    {
+      "operation": 7,
+      "kind": "write",
+      "phase": "ones",
+      "address": 7,
+      "expected_bit": 1,
+      "DOUT_V": 1.556293097957123e-07,
+      "pass": true
+    },
+    {
+      "operation": 8,
+      "kind": "write",
+      "phase": "ones",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.5478090918357997e-07,
+      "pass": true
+    },
+    {
+      "operation": 9,
+      "kind": "write",
+      "phase": "ones",
+      "address": 9,
+      "expected_bit": 1,
+      "DOUT_V": 1.547848456412273e-07,
+      "pass": true
+    },
+    {
+      "operation": 10,
+      "kind": "write",
+      "phase": "ones",
+      "address": 10,
+      "expected_bit": 1,
+      "DOUT_V": 1.4897129642671175e-07,
+      "pass": true
+    },
+    {
+      "operation": 11,
+      "kind": "write",
+      "phase": "ones",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.566597802918953e-07,
+      "pass": true
+    },
+    {
+      "operation": 12,
+      "kind": "write",
+      "phase": "ones",
+      "address": 12,
+      "expected_bit": 1,
+      "DOUT_V": 1.6580895783932942e-07,
+      "pass": true
+    },
+    {
+      "operation": 13,
+      "kind": "write",
+      "phase": "ones",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.5499189509804177e-07,
+      "pass": true
+    },
+    {
+      "operation": 14,
+      "kind": "write",
+      "phase": "ones",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.5412731374474208e-07,
+      "pass": true
+    },
+    {
+      "operation": 15,
+      "kind": "write",
+      "phase": "ones",
+      "address": 15,
+      "expected_bit": 1,
+      "DOUT_V": 1.541269290727127e-07,
+      "pass": true
+    },
+    {
+      "operation": 16,
+      "kind": "write",
+      "phase": "ones",
+      "address": 16,
+      "expected_bit": 1,
+      "DOUT_V": 1.6435142000210162e-07,
+      "pass": true
+    },
+    {
+      "operation": 17,
+      "kind": "write",
+      "phase": "ones",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.5604760763794453e-07,
+      "pass": true
+    },
+    {
+      "operation": 18,
+      "kind": "write",
+      "phase": "ones",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.721997030127947e-07,
+      "pass": true
+    },
+    {
+      "operation": 19,
+      "kind": "write",
+      "phase": "ones",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.688765435731963e-07,
+      "pass": true
+    },
+    {
+      "operation": 20,
+      "kind": "write",
+      "phase": "ones",
+      "address": 20,
+      "expected_bit": 1,
+      "DOUT_V": 1.7103653645167162e-07,
+      "pass": true
+    },
+    {
+      "operation": 21,
+      "kind": "write",
+      "phase": "ones",
+      "address": 21,
+      "expected_bit": 1,
+      "DOUT_V": 1.700398406862361e-07,
+      "pass": true
+    },
+    {
+      "operation": 22,
+      "kind": "write",
+      "phase": "ones",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.7087934806285185e-07,
+      "pass": true
+    },
+    {
+      "operation": 23,
+      "kind": "write",
+      "phase": "ones",
+      "address": 23,
+      "expected_bit": 1,
+      "DOUT_V": 1.700404399112908e-07,
+      "pass": true
+    },
+    {
+      "operation": 24,
+      "kind": "read",
+      "phase": "ones",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000207616397,
+      "pass": true
+    },
+    {
+      "operation": 25,
+      "kind": "read",
+      "phase": "ones",
+      "address": 1,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999774444511,
+      "pass": true
+    },
+    {
+      "operation": 26,
+      "kind": "read",
+      "phase": "ones",
+      "address": 2,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999773673194,
+      "pass": true
+    },
+    {
+      "operation": 27,
+      "kind": "read",
+      "phase": "ones",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999775715081,
+      "pass": true
+    },
+    {
+      "operation": 28,
+      "kind": "read",
+      "phase": "ones",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999776205416,
+      "pass": true
+    },
+    {
+      "operation": 29,
+      "kind": "read",
+      "phase": "ones",
+      "address": 5,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999775677009,
+      "pass": true
+    },
+    {
+      "operation": 30,
+      "kind": "read",
+      "phase": "ones",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999998452777,
+      "pass": true
+    },
+    {
+      "operation": 31,
+      "kind": "read",
+      "phase": "ones",
+      "address": 7,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999540843773,
+      "pass": true
+    },
+    {
+      "operation": 32,
+      "kind": "read",
+      "phase": "ones",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999543077084,
+      "pass": true
+    },
+    {
+      "operation": 33,
+      "kind": "read",
+      "phase": "ones",
+      "address": 9,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999541325447,
+      "pass": true
+    },
+    {
+      "operation": 34,
+      "kind": "read",
+      "phase": "ones",
+      "address": 10,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999540410308,
+      "pass": true
+    },
+    {
+      "operation": 35,
+      "kind": "read",
+      "phase": "ones",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999541416606,
+      "pass": true
+    },
+    {
+      "operation": 36,
+      "kind": "read",
+      "phase": "ones",
+      "address": 12,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000009333397,
+      "pass": true
+    },
+    {
+      "operation": 37,
+      "kind": "read",
+      "phase": "ones",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999780403089,
+      "pass": true
+    },
+    {
+      "operation": 38,
+      "kind": "read",
+      "phase": "ones",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999778371306,
+      "pass": true
+    },
+    {
+      "operation": 39,
+      "kind": "read",
+      "phase": "ones",
+      "address": 15,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999780710017,
+      "pass": true
+    },
+    {
+      "operation": 40,
+      "kind": "read",
+      "phase": "ones",
+      "address": 16,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999776962171,
+      "pass": true
+    },
+    {
+      "operation": 41,
+      "kind": "read",
+      "phase": "ones",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999779656748,
+      "pass": true
+    },
+    {
+      "operation": 42,
+      "kind": "read",
+      "phase": "ones",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.09999948804392,
+      "pass": true
+    },
+    {
+      "operation": 43,
+      "kind": "read",
+      "phase": "ones",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999745818099,
+      "pass": true
+    },
+    {
+      "operation": 44,
+      "kind": "read",
+      "phase": "ones",
+      "address": 20,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999931699875,
+      "pass": true
+    },
+    {
+      "operation": 45,
+      "kind": "read",
+      "phase": "ones",
+      "address": 21,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999933927213,
+      "pass": true
+    },
+    {
+      "operation": 46,
+      "kind": "read",
+      "phase": "ones",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999931109683,
+      "pass": true
+    },
+    {
+      "operation": 47,
+      "kind": "read",
+      "phase": "ones",
+      "address": 23,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999745862214,
+      "pass": true
+    },
+    {
+      "operation": 48,
+      "kind": "read",
+      "phase": "ones",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000006243603,
+      "pass": true
+    },
+    {
+      "operation": 49,
+      "kind": "read",
+      "phase": "ones",
+      "address": 1,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999775756621,
+      "pass": true
+    },
+    {
+      "operation": 50,
+      "kind": "read",
+      "phase": "ones",
+      "address": 2,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999773674644,
+      "pass": true
+    },
+    {
+      "operation": 51,
+      "kind": "read",
+      "phase": "ones",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999775717112,
+      "pass": true
+    },
+    {
+      "operation": 52,
+      "kind": "read",
+      "phase": "ones",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999776207082,
+      "pass": true
+    },
+    {
+      "operation": 53,
+      "kind": "read",
+      "phase": "ones",
+      "address": 5,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999775679007,
+      "pass": true
+    },
+    {
+      "operation": 54,
+      "kind": "read",
+      "phase": "ones",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999998458746,
+      "pass": true
+    },
+    {
+      "operation": 55,
+      "kind": "read",
+      "phase": "ones",
+      "address": 7,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999540848485,
+      "pass": true
+    },
+    {
+      "operation": 56,
+      "kind": "read",
+      "phase": "ones",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999543077101,
+      "pass": true
+    },
+    {
+      "operation": 57,
+      "kind": "read",
+      "phase": "ones",
+      "address": 9,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999541325468,
+      "pass": true
+    },
+    {
+      "operation": 58,
+      "kind": "read",
+      "phase": "ones",
+      "address": 10,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999540410328,
+      "pass": true
+    },
+    {
+      "operation": 59,
+      "kind": "read",
+      "phase": "ones",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999541416627,
+      "pass": true
+    },
+    {
+      "operation": 60,
+      "kind": "read",
+      "phase": "ones",
+      "address": 12,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000009333398,
+      "pass": true
+    },
+    {
+      "operation": 61,
+      "kind": "read",
+      "phase": "ones",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999780403093,
+      "pass": true
+    },
+    {
+      "operation": 62,
+      "kind": "read",
+      "phase": "ones",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.09999977837131,
+      "pass": true
+    },
+    {
+      "operation": 63,
+      "kind": "read",
+      "phase": "ones",
+      "address": 15,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999780710021,
+      "pass": true
+    },
+    {
+      "operation": 64,
+      "kind": "read",
+      "phase": "ones",
+      "address": 16,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999776962176,
+      "pass": true
+    },
+    {
+      "operation": 65,
+      "kind": "read",
+      "phase": "ones",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999779656753,
+      "pass": true
+    },
+    {
+      "operation": 66,
+      "kind": "read",
+      "phase": "ones",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999488050306,
+      "pass": true
+    },
+    {
+      "operation": 67,
+      "kind": "read",
+      "phase": "ones",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999745818099,
+      "pass": true
+    },
+    {
+      "operation": 68,
+      "kind": "read",
+      "phase": "ones",
+      "address": 20,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999931699875,
+      "pass": true
+    },
+    {
+      "operation": 69,
+      "kind": "read",
+      "phase": "ones",
+      "address": 21,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999933927213,
+      "pass": true
+    },
+    {
+      "operation": 70,
+      "kind": "read",
+      "phase": "ones",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999931109684,
+      "pass": true
+    },
+    {
+      "operation": 71,
+      "kind": "read",
+      "phase": "ones",
+      "address": 23,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999745862213,
+      "pass": true
+    },
+    {
+      "operation": 72,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 0,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999657952943,
+      "pass": true
+    },
+    {
+      "operation": 73,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999655685188,
+      "pass": true
+    },
+    {
+      "operation": 74,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": 1.09999965497138,
+      "pass": true
+    },
+    {
+      "operation": 75,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 3,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999655658771,
+      "pass": true
+    },
+    {
+      "operation": 76,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 4,
+      "expected_bit": 0,
+      "DOUT_V": 1.09999968511347,
+      "pass": true
+    },
+    {
+      "operation": 77,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999655617083,
+      "pass": true
+    },
+    {
+      "operation": 78,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 6,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999651194049,
+      "pass": true
+    },
+    {
+      "operation": 79,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999688211053,
+      "pass": true
+    },
+    {
+      "operation": 80,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 8,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999688898806,
+      "pass": true
+    },
+    {
+      "operation": 81,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999653487769,
+      "pass": true
+    },
+    {
+      "operation": 82,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999691580086,
+      "pass": true
+    },
+    {
+      "operation": 83,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 11,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999653488168,
+      "pass": true
+    },
+    {
+      "operation": 84,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999649887976,
+      "pass": true
+    },
+    {
+      "operation": 85,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 13,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999686835585,
+      "pass": true
+    },
+    {
+      "operation": 86,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 14,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999687539517,
+      "pass": true
+    },
+    {
+      "operation": 87,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999686834412,
+      "pass": true
+    },
+    {
+      "operation": 88,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999651270868,
+      "pass": true
+    },
+    {
+      "operation": 89,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 17,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999686834099,
+      "pass": true
+    },
+    {
+      "operation": 90,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 18,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999650268222,
+      "pass": true
+    },
+    {
+      "operation": 91,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 19,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999654066927,
+      "pass": true
+    },
+    {
+      "operation": 92,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999653334687,
+      "pass": true
+    },
+    {
+      "operation": 93,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": 1.09999968841653,
+      "pass": true
+    },
+    {
+      "operation": 94,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 22,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999690810376,
+      "pass": true
+    },
+    {
+      "operation": 95,
+      "kind": "write",
+      "phase": "zeros",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": 1.099999688415868,
+      "pass": true
+    },
+    {
+      "operation": 96,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 0,
+      "expected_bit": 0,
+      "DOUT_V": -2.456758546580641e-07,
+      "pass": true
+    },
+    {
+      "operation": 97,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": -2.8739580526188017e-08,
+      "pass": true
+    },
+    {
+      "operation": 98,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": -2.8227998693181277e-08,
+      "pass": true
+    },
+    {
+      "operation": 99,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 3,
+      "expected_bit": 0,
+      "DOUT_V": -2.9412831125541674e-08,
+      "pass": true
+    },
+    {
+      "operation": 100,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 4,
+      "expected_bit": 0,
+      "DOUT_V": -2.5738714883943537e-08,
+      "pass": true
+    },
+    {
+      "operation": 101,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": -2.9415655311173252e-08,
+      "pass": true
+    },
+    {
+      "operation": 102,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 6,
+      "expected_bit": 0,
+      "DOUT_V": -4.032326354149535e-09,
+      "pass": true
+    },
+    {
+      "operation": 103,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": -6.1911979586854875e-09,
+      "pass": true
+    },
+    {
+      "operation": 104,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 8,
+      "expected_bit": 0,
+      "DOUT_V": -3.3221030224550466e-09,
+      "pass": true
+    },
+    {
+      "operation": 105,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": -6.12713252693087e-09,
+      "pass": true
+    },
+    {
+      "operation": 106,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": -7.107167540564974e-11,
+      "pass": true
+    },
+    {
+      "operation": 107,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 11,
+      "expected_bit": 0,
+      "DOUT_V": -6.141533141813545e-09,
+      "pass": true
+    },
+    {
+      "operation": 108,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": -7.160264731734185e-08,
+      "pass": true
+    },
+    {
+      "operation": 109,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 13,
+      "expected_bit": 0,
+      "DOUT_V": -4.372639305433667e-08,
+      "pass": true
+    },
+    {
+      "operation": 110,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 14,
+      "expected_bit": 0,
+      "DOUT_V": 2.3596305995684427e-08,
+      "pass": true
+    },
+    {
+      "operation": 111,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": -4.3740265965612254e-08,
+      "pass": true
+    },
+    {
+      "operation": 112,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 2.300237517159106e-08,
+      "pass": true
+    },
+    {
+      "operation": 113,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 17,
+      "expected_bit": 0,
+      "DOUT_V": -4.373974965117412e-08,
+      "pass": true
+    },
+    {
+      "operation": 114,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 18,
+      "expected_bit": 0,
+      "DOUT_V": -3.505231100213823e-08,
+      "pass": true
+    },
+    {
+      "operation": 115,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 19,
+      "expected_bit": 0,
+      "DOUT_V": -3.6168419829557395e-08,
+      "pass": true
+    },
+    {
+      "operation": 116,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": -7.134365896871534e-08,
+      "pass": true
+    },
+    {
+      "operation": 117,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": -3.8204859316942274e-08,
+      "pass": true
+    },
+    {
+      "operation": 118,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 22,
+      "expected_bit": 0,
+      "DOUT_V": -3.8324717558971296e-08,
+      "pass": true
+    },
+    {
+      "operation": 119,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": -3.821243380098045e-08,
+      "pass": true
+    },
+    {
+      "operation": 120,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 0,
+      "expected_bit": 0,
+      "DOUT_V": -3.3123603751699715e-08,
+      "pass": true
+    },
+    {
+      "operation": 121,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": -2.9631562445838865e-08,
+      "pass": true
+    },
+    {
+      "operation": 122,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": -2.8225787100209843e-08,
+      "pass": true
+    },
+    {
+      "operation": 123,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 3,
+      "expected_bit": 0,
+      "DOUT_V": -2.9412449561366255e-08,
+      "pass": true
+    },
+    {
+      "operation": 124,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 4,
+      "expected_bit": 0,
+      "DOUT_V": -2.57383263427986e-08,
+      "pass": true
+    },
+    {
+      "operation": 125,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": -2.941526302656641e-08,
+      "pass": true
+    },
+    {
+      "operation": 126,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 6,
+      "expected_bit": 0,
+      "DOUT_V": -4.028608217569085e-09,
+      "pass": true
+    },
+    {
+      "operation": 127,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": -6.190165607004732e-09,
+      "pass": true
+    },
+    {
+      "operation": 128,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 8,
+      "expected_bit": 0,
+      "DOUT_V": -3.3217854002178555e-09,
+      "pass": true
+    },
+    {
+      "operation": 129,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": -6.126336043872752e-09,
+      "pass": true
+    },
+    {
+      "operation": 130,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": -7.064741743278298e-11,
+      "pass": true
+    },
+    {
+      "operation": 131,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 11,
+      "expected_bit": 0,
+      "DOUT_V": -6.14074105988273e-09,
+      "pass": true
+    },
+    {
+      "operation": 132,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": -7.160233026716638e-08,
+      "pass": true
+    },
+    {
+      "operation": 133,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 13,
+      "expected_bit": 0,
+      "DOUT_V": -4.3726630303682884e-08,
+      "pass": true
+    },
+    {
+      "operation": 134,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 14,
+      "expected_bit": 0,
+      "DOUT_V": 2.3596276865870487e-08,
+      "pass": true
+    },
+    {
+      "operation": 135,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": -4.3740248502452896e-08,
+      "pass": true
+    },
+    {
+      "operation": 136,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 2.3002349651699525e-08,
+      "pass": true
+    },
+    {
+      "operation": 137,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 17,
+      "expected_bit": 0,
+      "DOUT_V": -4.3739720425445105e-08,
+      "pass": true
+    },
+    {
+      "operation": 138,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 18,
+      "expected_bit": 0,
+      "DOUT_V": -3.505356659139207e-08,
+      "pass": true
+    },
+    {
+      "operation": 139,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 19,
+      "expected_bit": 0,
+      "DOUT_V": -3.6168420633898856e-08,
+      "pass": true
+    },
+    {
+      "operation": 140,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": -7.134367562996178e-08,
+      "pass": true
+    },
+    {
+      "operation": 141,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": -3.820486171763813e-08,
+      "pass": true
+    },
+    {
+      "operation": 142,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 22,
+      "expected_bit": 0,
+      "DOUT_V": -3.8324714528739435e-08,
+      "pass": true
+    },
+    {
+      "operation": 143,
+      "kind": "read",
+      "phase": "zeros",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": -3.821243620306608e-08,
+      "pass": true
+    },
+    {
+      "operation": 144,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.5067545683015664e-07,
+      "pass": true
+    },
+    {
+      "operation": 145,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": 1.9313463295540904e-07,
+      "pass": true
+    },
+    {
+      "operation": 146,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": 1.284745602222018e-07,
+      "pass": true
+    },
+    {
+      "operation": 147,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.727601275493345e-07,
+      "pass": true
+    },
+    {
+      "operation": 148,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.7150345088230214e-07,
+      "pass": true
+    },
+    {
+      "operation": 149,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": 1.9308946140545304e-07,
+      "pass": true
+    },
+    {
+      "operation": 150,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.476019779078791e-07,
+      "pass": true
+    },
+    {
+      "operation": 151,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": 1.338385528338281e-07,
+      "pass": true
+    },
+    {
+      "operation": 152,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.5361782692688404e-07,
+      "pass": true
+    },
+    {
+      "operation": 153,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": 1.997402340438964e-07,
+      "pass": true
+    },
+    {
+      "operation": 154,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": 1.9368131619479506e-07,
+      "pass": true
+    },
+    {
+      "operation": 155,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.5361643296739018e-07,
+      "pass": true
+    },
+    {
+      "operation": 156,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": 1.9643956953044824e-07,
+      "pass": true
+    },
+    {
+      "operation": 157,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.532670923035184e-07,
+      "pass": true
+    },
+    {
+      "operation": 158,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.555133033946043e-07,
+      "pass": true
+    },
+    {
+      "operation": 159,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": 1.9958629413709396e-07,
+      "pass": true
+    },
+    {
+      "operation": 160,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 1.9302795259000155e-07,
+      "pass": true
+    },
+    {
+      "operation": 161,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.532709068690002e-07,
+      "pass": true
+    },
+    {
+      "operation": 162,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.515143778263992e-07,
+      "pass": true
+    },
+    {
+      "operation": 163,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.7034160653644145e-07,
+      "pass": true
+    },
+    {
+      "operation": 164,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": 2.016024892778442e-07,
+      "pass": true
+    },
+    {
+      "operation": 165,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": 1.9798706928550664e-07,
+      "pass": true
+    },
+    {
+      "operation": 166,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.7125786627708888e-07,
+      "pass": true
+    },
+    {
+      "operation": 167,
+      "kind": "write",
+      "phase": "mixed",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": 1.9198815880071952e-07,
+      "pass": true
+    },
+    {
+      "operation": 168,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.10000035200483,
+      "pass": true
+    },
+    {
+      "operation": 169,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": 1.6171957552525674e-07,
+      "pass": true
+    },
+    {
+      "operation": 170,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": -2.7250032066438537e-08,
+      "pass": true
+    },
+    {
+      "operation": 171,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999633817035,
+      "pass": true
+    },
+    {
+      "operation": 172,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999776054687,
+      "pass": true
+    },
+    {
+      "operation": 173,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": 1.6243547971542698e-07,
+      "pass": true
+    },
+    {
+      "operation": 174,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000503103832,
+      "pass": true
+    },
+    {
+      "operation": 175,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": 9.452714891765976e-08,
+      "pass": true
+    },
+    {
+      "operation": 176,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000470515126,
+      "pass": true
+    },
+    {
+      "operation": 177,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": 9.442746034739577e-08,
+      "pass": true
+    },
+    {
+      "operation": 178,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": 1.6200395971771934e-09,
+      "pass": true
+    },
+    {
+      "operation": 179,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000467912708,
+      "pass": true
+    },
+    {
+      "operation": 180,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": 6.977477636101851e-08,
+      "pass": true
+    },
+    {
+      "operation": 181,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999793221841,
+      "pass": true
+    },
+    {
+      "operation": 182,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999778145529,
+      "pass": true
+    },
+    {
+      "operation": 183,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": 1.683361280537455e-07,
+      "pass": true
+    },
+    {
+      "operation": 184,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 2.431908516195572e-08,
+      "pass": true
+    },
+    {
+      "operation": 185,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999793169955,
+      "pass": true
+    },
+    {
+      "operation": 186,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999488236619,
+      "pass": true
+    },
+    {
+      "operation": 187,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999745615521,
+      "pass": true
+    },
+    {
+      "operation": 188,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": -1.2896825056800963e-07,
+      "pass": true
+    },
+    {
+      "operation": 189,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": -3.80911992671511e-08,
+      "pass": true
+    },
+    {
+      "operation": 190,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999665494602,
+      "pass": true
+    },
+    {
+      "operation": 191,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": -1.292473265502868e-07,
+      "pass": true
+    },
+    {
+      "operation": 192,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999998119031524,
+      "pass": true
+    },
+    {
+      "operation": 193,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": 1.6171468427863772e-07,
+      "pass": true
+    },
+    {
+      "operation": 194,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": -2.7249947378799016e-08,
+      "pass": true
+    },
+    {
+      "operation": 195,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999996338170466,
+      "pass": true
+    },
+    {
+      "operation": 196,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999997760546532,
+      "pass": true
+    },
+    {
+      "operation": 197,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": 1.6243579044517216e-07,
+      "pass": true
+    },
+    {
+      "operation": 198,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000503118184,
+      "pass": true
+    },
+    {
+      "operation": 199,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": 9.45271503993921e-08,
+      "pass": true
+    },
+    {
+      "operation": 200,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.1000004705149689,
+      "pass": true
+    },
+    {
+      "operation": 201,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": 9.442745887487034e-08,
+      "pass": true
+    },
+    {
+      "operation": 202,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": 1.6200993266718526e-09,
+      "pass": true
+    },
+    {
+      "operation": 203,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.1000004679125548,
+      "pass": true
+    },
+    {
+      "operation": 204,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": 6.970367557258907e-08,
+      "pass": true
+    },
+    {
+      "operation": 205,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999793221863,
+      "pass": true
+    },
+    {
+      "operation": 206,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999997781455302,
+      "pass": true
+    },
+    {
+      "operation": 207,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": 1.6833629843755202e-07,
+      "pass": true
+    },
+    {
+      "operation": 208,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 2.4319133679856295e-08,
+      "pass": true
+    },
+    {
+      "operation": 209,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999793169987,
+      "pass": true
+    },
+    {
+      "operation": 210,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999994882366189,
+      "pass": true
+    },
+    {
+      "operation": 211,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999997456155233,
+      "pass": true
+    },
+    {
+      "operation": 212,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": -1.2896824594429955e-07,
+      "pass": true
+    },
+    {
+      "operation": 213,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": -3.809120332514305e-08,
+      "pass": true
+    },
+    {
+      "operation": 214,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.099999665492792,
+      "pass": true
+    },
+    {
+      "operation": 215,
+      "kind": "read",
+      "phase": "mixed",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": -1.2924732193886873e-07,
+      "pass": true
+    },
+    {
+      "operation": 216,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.6254944209198613e-07,
+      "pass": true
+    },
+    {
+      "operation": 217,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 2.0160791912157145e-07,
+      "pass": true
+    },
+    {
+      "operation": 218,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 7,
+      "expected_bit": 1,
+      "DOUT_V": 1.6123566901671733e-07,
+      "pass": true
+    },
+    {
+      "operation": 219,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 7,
+      "expected_bit": 1,
+      "DOUT_V": 1.6519119031962538e-07,
+      "pass": true
+    },
+    {
+      "operation": 220,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.6139011663445535e-07,
+      "pass": true
+    },
+    {
+      "operation": 221,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.651716001805485e-07,
+      "pass": true
+    },
+    {
+      "operation": 222,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 15,
+      "expected_bit": 1,
+      "DOUT_V": 1.6203271244450388e-07,
+      "pass": true
+    },
+    {
+      "operation": 223,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 15,
+      "expected_bit": 1,
+      "DOUT_V": 1.651671004722354e-07,
+      "pass": true
+    },
+    {
+      "operation": 224,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.6149558787532251e-07,
+      "pass": true
+    },
+    {
+      "operation": 225,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.651630517758423e-07,
+      "pass": true
+    },
+    {
+      "operation": 226,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 23,
+      "expected_bit": 1,
+      "DOUT_V": 1.6203138863632207e-07,
+      "pass": true
+    },
+    {
+      "operation": 227,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 23,
+      "expected_bit": 1,
+      "DOUT_V": 1.6516022926103066e-07,
+      "pass": true
+    },
+    {
+      "operation": 228,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 30,
+      "expected_bit": 1,
+      "DOUT_V": 1.6143662709786046e-07,
+      "pass": true
+    },
+    {
+      "operation": 229,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 30,
+      "expected_bit": 1,
+      "DOUT_V": 1.651583563358249e-07,
+      "pass": true
+    },
+    {
+      "operation": 230,
+      "kind": "invalid_write",
+      "phase": "invalid",
+      "address": 31,
+      "expected_bit": 1,
+      "DOUT_V": 1.6203082787431965e-07,
+      "pass": true
+    },
+    {
+      "operation": 231,
+      "kind": "invalid_read",
+      "phase": "invalid",
+      "address": 31,
+      "expected_bit": 1,
+      "DOUT_V": 1.6515675669208274e-07,
+      "pass": true
+    },
+    {
+      "operation": 232,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.619682288237424e-07,
+      "pass": true
+    },
+    {
+      "operation": 233,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 1,
+      "expected_bit": 1,
+      "DOUT_V": 1.6198154593136417e-07,
+      "pass": true
+    },
+    {
+      "operation": 234,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 2,
+      "expected_bit": 1,
+      "DOUT_V": 1.6162636594823824e-07,
+      "pass": true
+    },
+    {
+      "operation": 235,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.6198196453094476e-07,
+      "pass": true
+    },
+    {
+      "operation": 236,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.6217481616215562e-07,
+      "pass": true
+    },
+    {
+      "operation": 237,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 5,
+      "expected_bit": 1,
+      "DOUT_V": 1.6198634258281322e-07,
+      "pass": true
+    },
+    {
+      "operation": 238,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.6163083343658598e-07,
+      "pass": true
+    },
+    {
+      "operation": 239,
+      "kind": "conflict",
+      "phase": "interlock",
+      "address": 7,
+      "expected_bit": 1,
+      "DOUT_V": 1.6198632685830846e-07,
+      "pass": true
+    },
+    {
+      "operation": 240,
+      "kind": "overlap",
+      "phase": "clock_interlock",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.6050570799366601e-07,
+      "pass": true
+    },
+    {
+      "operation": 241,
+      "kind": "overlap",
+      "phase": "clock_interlock",
+      "address": 1,
+      "expected_bit": 1,
+      "DOUT_V": 1.629940845464435e-07,
+      "pass": true
+    },
+    {
+      "operation": 242,
+      "kind": "overlap",
+      "phase": "clock_interlock",
+      "address": 2,
+      "expected_bit": 1,
+      "DOUT_V": 1.6280674143029538e-07,
+      "pass": true
+    },
+    {
+      "operation": 243,
+      "kind": "overlap",
+      "phase": "clock_interlock",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.6280722915995955e-07,
+      "pass": true
+    },
+    {
+      "operation": 244,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 0,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999998396362078,
+      "pass": true
+    },
+    {
+      "operation": 245,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 1,
+      "expected_bit": 0,
+      "DOUT_V": 1.4654548964531787e-07,
+      "pass": true
+    },
+    {
+      "operation": 246,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 2,
+      "expected_bit": 0,
+      "DOUT_V": -1.1653179317500253e-08,
+      "pass": true
+    },
+    {
+      "operation": 247,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 3,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999996964286363,
+      "pass": true
+    },
+    {
+      "operation": 248,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 4,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999999682906685,
+      "pass": true
+    },
+    {
+      "operation": 249,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 5,
+      "expected_bit": 0,
+      "DOUT_V": 1.444600546228099e-07,
+      "pass": true
+    },
+    {
+      "operation": 250,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 6,
+      "expected_bit": 1,
+      "DOUT_V": 1.1000000599504738,
+      "pass": true
+    },
+    {
+      "operation": 251,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 7,
+      "expected_bit": 0,
+      "DOUT_V": 1.0259903076290502e-07,
+      "pass": true
+    },
+    {
+      "operation": 252,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 8,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999996352121697,
+      "pass": true
+    },
+    {
+      "operation": 253,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 9,
+      "expected_bit": 0,
+      "DOUT_V": 1.0062206165985123e-07,
+      "pass": true
+    },
+    {
+      "operation": 254,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 10,
+      "expected_bit": 0,
+      "DOUT_V": -3.2126391014931564e-08,
+      "pass": true
+    },
+    {
+      "operation": 255,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 11,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999996357087107,
+      "pass": true
+    },
+    {
+      "operation": 256,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 12,
+      "expected_bit": 0,
+      "DOUT_V": 1.6954011224678422e-07,
+      "pass": true
+    },
+    {
+      "operation": 257,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 13,
+      "expected_bit": 1,
+      "DOUT_V": 1.1000001560401786,
+      "pass": true
+    },
+    {
+      "operation": 258,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 14,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999999612377025,
+      "pass": true
+    },
+    {
+      "operation": 259,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 15,
+      "expected_bit": 0,
+      "DOUT_V": 3.518674846397902e-07,
+      "pass": true
+    },
+    {
+      "operation": 260,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 16,
+      "expected_bit": 0,
+      "DOUT_V": 2.208473570262208e-08,
+      "pass": true
+    },
+    {
+      "operation": 261,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 17,
+      "expected_bit": 1,
+      "DOUT_V": 1.1000001561282784,
+      "pass": true
+    },
+    {
+      "operation": 262,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 18,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999994988261343,
+      "pass": true
+    },
+    {
+      "operation": 263,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 19,
+      "expected_bit": 1,
+      "DOUT_V": 1.0999999178986035,
+      "pass": true
+    },
+    {
+      "operation": 264,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 20,
+      "expected_bit": 0,
+      "DOUT_V": 2.0553147095558993e-07,
+      "pass": true
+    },
+    {
+      "operation": 265,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 21,
+      "expected_bit": 0,
+      "DOUT_V": -7.736220454341837e-08,
+      "pass": true
+    },
+    {
+      "operation": 266,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 22,
+      "expected_bit": 1,
+      "DOUT_V": 1.100000077311143,
+      "pass": true
+    },
+    {
+      "operation": 267,
+      "kind": "read",
+      "phase": "post_interlock_readback",
+      "address": 23,
+      "expected_bit": 0,
+      "DOUT_V": 2.0488428399088573e-07,
+      "pass": true
+    }
+  ],
+  "patterns": {
+    "ones": "111111111111111111111111",
+    "zeros": "000000000000000000000000",
+    "mixed": "100110101001011001110010"
+  }
+}

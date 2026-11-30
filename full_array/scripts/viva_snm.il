@@ -1,0 +1,17 @@
+load("scripts/viva_common.il")
+procedure(snm(dir name x y s w1lab w2lab mode)
+  let((win w1 w2)
+    openResults(strcat("../sram_cell/results/" dir "/psf")) selectResult('dc)
+    if(mode=="read" then
+      w1=v("VOUT") w2=drCreateWaveform(drGetWaveformYVec(w1) drGetWaveformXVec(w1))
+    else
+      w1=v("VOUT1") w2=drCreateWaveform(drGetWaveformYVec(v("VOUT2")) drGetWaveformXVec(v("VOUT2"))))
+    win=awvCreatePlotWindow()
+    awvPlotWaveform(win list(w1 w2) ?expr list(w1lab w2lab) ?lineThickness list("extraThick" "extraThick"))
+    awvSetXLimit(win list(-0.35 1.55))
+    awvPlaceAMarker(win 1 x y ?positionMode "xy") awvPlaceBMarker(win 2 x+s y+s ?positionMode "xy")
+    shot(win name 1200 1100)))
+snm("read_snm_final" "snm_read" 0.8345333 0.2421401 0.2235818 "VTC" "mirror" "read")
+snm("read_snm_default" "snm_read_default" 0.2856333 0.8407703 0.2152539 "VTC" "mirror" "read")
+snm("write_snm_final" "snm_write" 0.0 0.1148160 0.5135739 "VTC1" "VTC2" "write")
+exit()

@@ -1,0 +1,404 @@
+\# Program start time:     UTC 2026.11.24 03:27:11.549
+\# Local time: EST (UTC-05:00) 2026.11.23 22:27:11.549
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay scripts/viva_report.il -log results/viva2/report.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x2800)
+\# Available geometry:			TL(0:0) BR(2559:2799)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        647 MB
+\# Available memory:	    459,083 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,729 MB
+\# Max mem available:	    459,204 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		3958143
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [22:27:11.075129] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 03:27:13.922
+\p > 
+\i ; All transient figures for the report (large fonts, thick traces). Output: results/viva2/
+\# [22:27:13.456185] Periodic Lic check successful
+\# [22:27:13.456274] Feature usage summary:
+\# [22:27:13.456275] 111
+\i load("scripts/viva_common.il")
+\t t
+\p > 
+\i procedure(S1(n) list(list(n) list(n)))
+\t S1
+\p > 
+\i procedure(fig(psf name groups w h xl)
+\i   let((win) openResults(psf) selectResult('tran)
+\i     win=awvCreatePlotWindow() plotStrips(win groups) awvSetDisplayMode(win "strip")
+\i     when(xl awvSetXLimit(win xl)) shot(win name w h) win))
+\t fig
+\p > 
+\i procedure(delta(psf name trig resp tedge redge t0 th xl xh)
+\i   let((win a b) openResults(psf) selectResult('tran)
+\i     win=awvCreatePlotWindow()
+\i     awvPlotWaveform(win list(v(car(trig)) v(car(resp))) ?expr list(cadr(trig) cadr(resp)) ?lineThickness list("extraThick" "extraThick"))
+\i     awvSetXLimit(win list(xl xh))
+\i     a=cross(clip(v(car(trig)) t0-1n t0+3n) th 1 tedge) b=cross(clip(v(car(resp)) t0-1n t0+15n) th 1 redge)
+\i     awvPlaceAMarker(win 1 a th ?positionMode "xy") awvPlaceBMarker(win 2 b th ?positionMode "xy")
+\i     printf("MEAS %s %.5g ps\n" name (b-a)*1e12) shot(win name w0 h0)))
+\t delta
+\p > 
+\i w0=1400 h0=850
+\t 850
+\p > 
+\i ; ---- single 6T cell
+\i fig("../sram_cell/results/write_nominal/psf" "cell_write" mapcar('S1 '("WL" "BL" "BL_bar" "Q" "Q_bar")) 1400 1150 list(0 400n))
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading oasis.cxt 
+\o Loading vdsil.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         373 MB, process size 2,230 MB at UTC 2026.11.24 03:27:15.081
+\o Loading adexl.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading simui.cxt 
+\o Loading viva.cxt 
+\# Current Window: window(2)
+\# Current Window: window(3)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG cell_write ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/cell_write.png")
+\t window:3
+\p > 
+\i delta("../sram_cell/results/write_nominal/psf" "cell_write_delta" '("BL" "BL") '("Q" "Q") "either" "either" 100n 0.55 99.9n 100.3n)
+\# Current Window: window(4)
+\# Memory report: using         960 MB, process size 6,908 MB at UTC 2026.11.24 03:27:16.028
+\o MEAS cell_write_delta 45.654 ps
+\o IMG cell_write_delta ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/cell_write_delta.png")
+\t t
+\p > 
+\i ; ---- logic and blocks (unit tests)
+\i fig("results/unit_nand3/psf" "nand3_sim" mapcar('S1 '("A" "B" "E" "Y")) 1400 1000 nil)
+\# Current Window: window(5)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG nand3_sim ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/nand3_sim.png")
+\t window:5
+\p > 
+\i fig("results/unit_row_decoder/psf" "rowdec_sim" mapcar('S1 '("EN" "R1" "R0" "WL0" "WL1" "WL2" "WL3")) 1400 1500 nil)
+\# Current Window: window(6)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG rowdec_sim ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/rowdec_sim.png")
+\t window:6
+\p > 
+\i fig("results/unit_column_decoder/psf" "coldec_sim" append(list(list('("C2" "C1" "C0") '("C2" "C1" "C0"))) mapcar('S1 '("CS0" "CS1" "CS2" "CS3" "CS4" "CS5"))) 1400 1600 nil)
+\# Current Window: window(7)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG coldec_sim ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/coldec_sim.png")
+\t window:7
+\p > 
+\i fig("results/unit_rw_control/psf" "rw_in" mapcar('S1 '("CLK2" "CLK1" "WR" "RD" "C2" "C1")) 1400 1350 nil)
+\# Current Window: window(8)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG rw_in ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/rw_in.png")
+\t window:8
+\p > 
+\i fig("results/unit_rw_control/psf" "rw_out" mapcar('S1 '("PCB" "WEN" "REN" "ROWEN")) 1400 1350 nil)
+\# Current Window: window(9)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG rw_out ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/rw_out.png")
+\t window:9
+\p > 
+\i fig("results/unit_sense_amp/psf" "sense_sim" list(S1("RE") list('("BIT" "BIT_bar") '("BIT" "BIT_bar")) S1("AMP_OUT")) 1400 1000 nil)
+\# Current Window: window(10)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG sense_sim ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/sense_sim.png")
+\t window:10
+\p > 
+\i ; ---- full array, timing run (cell 0,0)
+\i fig("results/array_timing/psf" "write_path" list(S1("CLK1") list('("WR") '("WR")) S1("DIN") list('("Xchip.WEN") '("WEN")) list('("Xchip.GBL" "Xchip.GBLB") '("GBL" "GBLB")) list('("Xchip.XMEM.Q0_0") '("Q00"))) 1400 1350 nil)
+\# Current Window: window(11)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG write_path ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/write_path.png")
+\t window:11
+\p > 
+\i fig("results/array_timing/psf" "internal" list(S1("CLK1") list('("Xchip.WL0") '("WL0")) list('("Xchip.BL0" "Xchip.BLB0") '("BL0" "BLB0")) list('("Xchip.XMEM.Q0_0" "Xchip.XMEM.QB0_0") '("Q00" "QB00")) list('("Xchip.SENSE") '("SENSE")) S1("DOUT")) 1400 1350 nil)
+\# Current Window: window(12)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG internal ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/internal.png")
+\t window:12
+\p > 
+\i tall="results/array_timing_all/psf"
+\t "results/array_timing_all/psf"
+\p > 
+\i delta(tall "d_write1" '("CLK1" "CLK1") '("Xchip.XMEM.Q0_5" "Q05") "rising" "rising" 1020n 0.55 1019.8n 1020.9n)
+\# Available memory:        458,480 MB at UTC 2026.11.24 03:27:38.394
+\# Memory report: Maximum memory size now 461,072 MB at UTC 2026.11.24 03:27:38.394
+\# Thread usage report: 69 active threads, active load 1.40 at UTC 2026.11.24 03:27:38.394
+\# Memory report: using       2,593 MB, process size 8,544 MB at UTC 2026.11.24 03:27:38.394
+\# Current Window: window(13)
+\o MEAS d_write1 415.33 ps
+\o IMG d_write1 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/d_write1.png")
+\t t
+\p > 
+\i delta(tall "d_read1" '("CLK1" "CLK1") '("DOUT" "DOUT") "rising" "rising" 1070n 0.55 1069.8n 1070.9n)
+\# Current Window: window(14)
+\o MEAS d_read1 388 ps
+\o IMG d_read1 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/d_read1.png")
+\t t
+\p > 
+\i delta(tall "d_write0" '("CLK1" "CLK1") '("Xchip.XMEM.Q0_5" "Q05") "rising" "falling" 1120n 0.55 1119.8n 1120.9n)
+\# Current Window: window(15)
+\o MEAS d_write0 218.71 ps
+\o IMG d_write0 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/d_write0.png")
+\t t
+\p > 
+\i delta(tall "d_read0" '("CLK1" "CLK1") '("DOUT" "DOUT") "rising" "falling" 1170n 0.55 1169.8n 1170.9n)
+\# Current Window: window(16)
+\o MEAS d_read0 385.85 ps
+\o IMG d_read0 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/d_read0.png")
+\t t
+\p > 
+\i fig(tall "timing_cell05" list(S1("CLK2") S1("CLK1") list('("WR" "RD") '("WR" "RD")) S1("DIN") list('("Xchip.XMEM.Q0_5") '("Q05")) S1("DOUT")) 1400 1250 list(1000n 1200n))
+\# Current Window: window(17)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG timing_cell05 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/timing_cell05.png")
+\t window:17
+\p > 
+\i ; precharge 10-90
+\i openResults("results/array_timing/psf") selectResult('tran)
+\t stdobj@0x30bb6fc8
+\p > 
+\i win=awvCreatePlotWindow()
+\# Current Window: window(18)
+\t window:18
+\p > 
+\i awvPlotWaveform(win list(v("Xchip.BLB0") v("Xchip.BL0") v("CLK2")) ?expr list("BLB0" "BL0" "CLK2") ?lineThickness list("extraThick" "extraThick" "extraThick"))
+\t t
+\p > 
+\i awvSetXLimit(win list(51.8n 53.2n))
+\t t
+\p > 
+\i a=cross(clip(v("Xchip.BLB0") 51n 62n) 0.11 1 "rising") b=cross(clip(v("Xchip.BLB0") 51n 62n) 0.99 1 "rising")
+\t 5.227188e-08
+\p > 
+\i awvPlaceAMarker(win 1 a 0.11 ?positionMode "xy") awvPlaceBMarker(win 1 b 0.99 ?positionMode "xy")
+\t "refPointMarker[16.16.12]"
+\p > 
+\i printf("MEAS precharge %.5g ps\n" (b-a)*1e12) shot(win "precharge" 1400 850)
+\o MEAS precharge 118.12 ps
+\o IMG precharge ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/precharge.png")
+\t t
+\p > 
+\i ; ---- nominal full-array run: storage of every cell, readback scans, protection cycles
+\i psf="results/array_tt_27/psf"
+\t "results/array_tt_27/psf"
+\p > 
+\i for(r 0 3
+\i   fig(psf sprintf(nil "storage_row%d" r) mapcar(lambda((c) list(list(sprintf(nil "Xchip.XMEM.Q%d_%d" r c)) list(sprintf(nil "Q%d%d" r c)))) '(0 1 2 3 4 5)) 1400 1250 list(-10n 12210n)))
+\# Memory report: using       2,872 MB, process size 8,825 MB at UTC 2026.11.24 03:27:44.822
+\# Current Window: window(19)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG storage_row0 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/storage_row0.png")
+\# Current Window: window(20)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG storage_row1 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/storage_row1.png")
+\# Current Window: window(21)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG storage_row2 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/storage_row2.png")
+\# Current Window: window(22)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG storage_row3 ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/storage_row3.png")
+\t t
+\p > 
+\i foreach(z list(list("ones" 1190n 2410n) list("zeros" 4790n 6010n) list("mixed" 8390n 9610n))
+\i   fig(psf strcat("read_" car(z)) list(S1("RD") list('("R1" "R0") '("R1" "R0")) list('("C2" "C1" "C0") '("C2" "C1" "C0")) S1("DOUT")) 1400 1050 list(cadr(z) caddr(z))))
+\# Current Window: window(23)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG read_ones ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/read_ones.png")
+\# Current Window: window(24)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG read_zeros ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/read_zeros.png")
+\# Current Window: window(25)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG read_mixed ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/read_mixed.png")
+\t (("ones" 1.19e-06 2.41e-06) 
+\t     ("zeros" 4.79e-06 6.01e-06) 
+\t     ("mixed" 8.39e-06 9.61e-06)
+\t )
+\p > 
+\i fig(psf "protection" list(S1("CLK2") S1("CLK1") S1("WR") S1("RD") list('("C2" "C1") '("C2" "C1")) list('("Xchip.ROWEN") '("ROWEN"))) 1400 1250 list(10790n 12210n))
+\# Current Window: window(26)
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\o IMG protection ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/protection.png")
+\t window:26
+\p > 
+\i ; ---- example timing (slide style): bit Q[1,2], neighbour Q[1,1], internal enables
+\i openResults("results/array_example/psf") selectResult('tran)
+\# Memory report: using       3,153 MB, process size 9,108 MB at UTC 2026.11.24 03:27:51.700
+\t stdobj@0x30bb00e0
+\p > 
+\i win=awvCreatePlotWindow()
+\# Current Window: window(27)
+\t window:27
+\p > 
+\i plotStrips(win list(S1("CLK2") S1("CLK1") list('("WR" "RD") '("WR" "RD")) S1("DIN") list('("R1" "R0" "C2" "C1" "C0") '("R1" "R0" "C2" "C1" "C0"))
+\i   list('("Xchip.WEN" "Xchip.REN") '("WEN" "REN")) list('("Xchip.XMEM.Q1_2") '("Q12")) list('("Xchip.XMEM.Q1_1") '("Q11")) S1("DOUT")))
+\t ((("CLK2") 
+\t 	("CLK2")
+\t     ) 
+\t     (("CLK1") 
+\t 	("CLK1")
+\t     ) 
+\t     (("WR" "RD") 
+\t 	("WR" "RD")
+\t     ) 
+\t     (("DIN") 
+\t 	("DIN")
+\t     ) 
+\t     (("R1" "R0" "C2" "C1" "C0") 
+\t 	("R1" "R0" "C2" "C1" "C0")
+\t     )
+\t     (("Xchip.WEN" "Xchip.REN") 
+\t 	("WEN" "REN")
+\t     ) 
+\t     (("Xchip.XMEM.Q1_2") 
+\t 	("Q12")
+\t     ) 
+\t     (("Xchip.XMEM.Q1_1") 
+\t 	("Q11")
+\t     ) 
+\t     (("DOUT") 
+\t 	("DOUT")
+\t     )
+\t )
+\p > 
+\i awvSetDisplayMode(win "strip")
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\w Select 'trace' to split 1-per strip, or 'leaf' to split by matching leaves
+\t t
+\p > 
+\i foreach(z list(list(70n "Xchip.XMEM.Q1_2" "rising" "t1") list(120n "DOUT" "rising" "t2") list(170n "Xchip.XMEM.Q1_2" "falling" "t3") list(220n "DOUT" "falling" "t4"))
+\i   let((a b) a=cross(clip(v("CLK1") car(z)-1n car(z)+3n) 0.55 1 "rising") b=cross(clip(v(cadr(z)) car(z)-1n car(z)+15n) 0.55 1 caddr(z))
+\i     awvPlaceXMarker(win a ?label cadddr(z)) printf("EX %s %.2f ps\n" cadddr(z) (b-a)*1e12)))
+\o EX t1 415.33 ps
+\o EX t2 387.48 ps
+\o EX t3 218.34 ps
+\o EX t4 385.17 ps
+\t ((7e-08 "Xchip.XMEM.Q1_2" "rising" "t1") 
+\t     (1.2e-07 "DOUT" "rising" "t2") 
+\t     (1.7e-07 "Xchip.XMEM.Q1_2" "falling" "t3") 
+\t     (2.2e-07 "DOUT" "falling" "t4")
+\t )
+\p > 
+\i shot(win "example" 2000 2500)
+\o IMG example ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva2/example.png")
+\t t
+\p > 
+\i exit()
+\o 
+\# Current Window: window(26)
+\# Current Window: window(25)
+\# Current Window: window(24)
+\# Current Window: window(23)
+\# Current Window: window(22)
+\# Current Window: window(21)
+\# Current Window: window(20)
+\# Current Window: window(19)
+\# Current Window: window(18)
+\# Current Window: window(17)
+\# Current Window: window(16)
+\# Current Window: window(15)
+\# Current Window: window(14)
+\# Current Window: window(13)
+\# Current Window: window(12)
+\# Current Window: window(11)
+\# Current Window: window(10)
+\# Current Window: window(9)
+\# Current Window: window(8)
+\# Current Window: window(7)
+\# Current Window: window(6)
+\# Current Window: window(5)
+\# Current Window: window(4)
+\# Current Window: window(3)
+\# Current Window: window(2)
+\# Lic Summary:
+\# [22:27:58.091259] Cdslmd servers: ece-itop-licsvr
+\# [22:27:58.091275] Feature usage summary:
+\# [22:27:58.091280] 111
+\# [22:27:58.091280] Virtuoso_ADE_Explorer
+\# Memory report: on exit          3,168 MB, process size 9,123 MB at UTC 2026.11.24 03:27:58.615
+\# Memory report: peak usage       3,168 MB, process size 9,123 MB

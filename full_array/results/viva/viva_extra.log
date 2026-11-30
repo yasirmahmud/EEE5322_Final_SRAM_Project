@@ -1,0 +1,190 @@
+\# Program start time:     UTC 2026.11.24 02:42:20.253
+\# Local time: EST (UTC-05:00) 2026.11.23 21:42:20.253
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay scripts/viva_extra.il -log results/viva/viva_extra.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x2600)
+\# Available geometry:			TL(0:0) BR(2559:2599)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        628 MB
+\# Available memory:	    459,855 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,747 MB
+\# Max mem available:	    459,975 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		3849036
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [21:42:20.075097] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.01s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 02:42:23.055
+\p > 
+\i procedure(thickPlot(win waves @key expr) awvPlotWaveform(win waves ?expr expr ?lineThickness mapcar(lambda((w) "extraThick") waves)))
+\t thickPlot
+\p > 
+\i procedure(shot(win name w h)
+\# [21:42:23.111859] Periodic Lic check successful
+\# [21:42:23.111864] Feature usage summary:
+\# [21:42:23.111865] 111
+\i   printf("IMG %s %L\n" name saveGraphImage(?window win ?fileName strcat("results/viva/" name ".png") ?width w ?height h ?units "pixels")))
+\t shot
+\p > 
+\i procedure(strip(name sigs labels w h xl)
+\i   let((win) win=awvCreatePlotWindow()
+\i     thickPlot(win mapcar(lambda((s) v(s)) sigs) ?expr labels) awvSetDisplayMode(win "strip")
+\i     when(xl awvSetXLimit(win xl)) shot(win name w h) win))
+\t strip
+\p > 
+\i ; single 6T cell (companion cell study)
+\i openResults("../sram_cell/results/write_nominal/psf") selectResult('tran)
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading oasis.cxt 
+\o Loading vdsil.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\# Memory report: using         365 MB, process size 2,107 MB at UTC 2026.11.24 02:42:24.235
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading simui.cxt 
+\o Loading viva.cxt 
+\t stdobj@0x2f915e78
+\p > 
+\i strip("cell_write" list("WL" "BL" "BL_bar" "Q" "Q_bar") list("WL" "BL" "BL_bar" "Q" "Q_bar") 1600 1100 list(0 400n))
+\# Current Window: window(2)
+\# Current Window: window(3)
+\o IMG cell_write ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva/cell_write.png")
+\t window:3
+\p > 
+\i win=awvCreatePlotWindow()
+\# Current Window: window(4)
+\t window:4
+\p > 
+\i thickPlot(win list(v("BL") v("Q")) ?expr list("BL" "Q"))
+\t t
+\p > 
+\i a=cross(clip(v("BL") 99n 102n) 0.55 1 "either") b=cross(clip(v("Q") 99.5n 110n) 0.55 1 "either")
+\t 1.000957e-07
+\p > 
+\i awvSetXLimit(win list(99.9n 100.3n))
+\t t
+\p > 
+\i awvPlaceAMarker(win 1 a 0.55 ?positionMode "xy") awvPlaceBMarker(win 2 b 0.55 ?positionMode "xy")
+\t "refPointMarker[2.2.2]"
+\p > 
+\i printf("MEAS cell_write %.5g ps\n" (b-a)*1e12) shot(win "cell_write_delta" 1600 800)
+\o MEAS cell_write 45.654 ps
+\o IMG cell_write_delta ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva/cell_write_delta.png")
+\t t
+\p > 
+\i openResults("../sram_cell/results/functional/psf") selectResult('tran)
+\t stdobj@0x2f915ed8
+\p > 
+\i strip("cell_functional" list("WL" "WEN" "PREb" "DIN" "BL" "BL_bar" "Q") list("WL" "WEN" "PREb" "DIN" "BL" "BL_bar" "Q") 1600 1400 nil)
+\# Current Window: window(5)
+\# Memory report: using         982 MB, process size 6,931 MB at UTC 2026.11.24 02:42:26.084
+\o IMG cell_functional ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva/cell_functional.png")
+\t window:5
+\p > 
+\i openResults("../sram_cell/results/read_snm_final/psf") selectResult('dc)
+\t stdobj@0x2f915f08
+\p > 
+\i w1=v("VOUT")
+\t srrWave:0x37545140
+\p > 
+\i w2=drCreateWaveform(drGetWaveformYVec(w1) drGetWaveformXVec(w1))
+\t srrWave:0x37545150
+\p > 
+\i win=awvCreatePlotWindow()
+\# Current Window: window(6)
+\t window:6
+\p > 
+\i thickPlot(win list(w1 w2) ?expr list("VTC: VOUT vs VIN" "mirrored VTC"))
+\t t
+\p > 
+\i shot(win "cell_read_snm" 1200 1100)
+\o IMG cell_read_snm ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva/cell_read_snm.png")
+\t t
+\p > 
+\i ; write path inside the array (timing run)
+\i openResults("results/array_timing/psf") selectResult('tran)
+\t stdobj@0x2f915f38
+\p > 
+\i strip("write_path" list("CLK1" "WR" "DIN" "Xchip.WEN" "Xchip.GBL" "Xchip.GBLB" "Xchip.XMEM.Q0_0") list("CLK1" "WR" "DIN" "WEN" "GBL" "GBLB" "Q[0,0]") 1600 1400 nil)
+\# Current Window: window(7)
+\o IMG write_path ("/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/viva/write_path.png")
+\t window:7
+\p > 
+\i exit()
+\o 
+\# Current Window: window(6)
+\# Current Window: window(5)
+\# Current Window: window(4)
+\# Current Window: window(3)
+\# Current Window: window(2)
+\# Lic Summary:
+\# [21:42:29.301930] Cdslmd servers: ece-itop-licsvr
+\# [21:42:29.301945] Feature usage summary:
+\# [21:42:29.301946] 111
+\# [21:42:29.301947] Virtuoso_ADE_Explorer
+\# Memory report: on exit          1,063 MB, process size 7,013 MB at UTC 2026.11.24 02:42:29.826
+\# Memory report: peak usage       1,063 MB, process size 7,013 MB

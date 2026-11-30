@@ -1,0 +1,454 @@
+\# Program start time:     UTC 2026.11.24 03:33:02.329
+\# Local time: EST (UTC-05:00) 2026.11.23 22:33:02.329
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/apps/cds/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/apps/cds/IC618/tools/dfII/bin/64bit/virtuoso -nocdsinit -replay /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/scripts/sch_white_generated.il -log /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/sch_white.log
+\# Host name (type):	ece-lnx-07 (x86_64)
+\# Operating system:	Linux 4.18.0-553.180.1.el8_10.x86_64 #1 SMP Tue Oct 27 22:01:38 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2560x1600)
+\# Available geometry:			TL(0:0) BR(2559:1599)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        629 MB
+\# Available memory:	    458,909 MB
+\# System memory:	    646,255 MB
+\# Maximum memory size:	    645,747 MB
+\# Max mem available:	    459,030 MB
+\# Initial memory used:	        120 MB
+\#        process size:	      1,732 MB
+\# Thread usage limits (effective/default):	maxthreads 2060485/2060485 maxload 64.00/64.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		ymahmud
+\o Working Directory:	ece-lnx-07:/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array
+\# Process Id:		3976536
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [22:33:02.075105] Configured Lic search path (22.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+\# Memory report: using         231 MB, process size 1,923 MB at UTC 2026.11.24 03:33:04.882
+\p > 
+\i lc=cdfCreateUserLibCDF(ddGetObj("gpdk045")) lc->instDisplayMode="instName" lc->paramDisplayMode="parameter"
+\# [22:33:04.471920] Periodic Lic check successful
+\# [22:33:04.471995] Feature usage summary:
+\# [22:33:04.471995] 111
+\o Loading cdf.cxt 
+\o Loading gpdk045/libInit.il ...
+\o 	Loading gpdk045/loadCxt.ile ... done!
+\o 	Loading context 'gpdk045' from library 'gpdk045' ... done!
+\o 	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+\o 	Loading gpdk045/gpdk045_customFilter.il ... done!
+\o 	Loading gpdk045/libInitCustomExit.il ... 
+\o 	Loading Environment Settings ...
+\o 	Loading Model Management File ...
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\# Memory report: using         377 MB, process size 2,184 MB at UTC 2026.11.24 03:33:06.128
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading UltraSim.cxt 
+\o Loading msgHandler.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+\o 
+\o   *************************************************************           
+\o   *              Cadence Design Systems, Inc.                 *           
+\o   *                                                           *           
+\o   *                    Generic 45nm PDK                       *           
+\o   *                        (gpdk045)                          *           
+\o   *                                                           *           
+\o   *************************************************************           
+\o 	
+\o 
+\o 	VERSION: 6.0 (09-September-2019)
+\o 
+\o done!
+\o Loaded gpdk045/libInit.il successfully!
+\t "parameter"
+\p > 
+\i foreach(c (list "nmos1v" "pmos1v") cc=cdfCreateUserCellCDF(ddGetObj("gpdk045" c)) cc->paramLabelSet="w l" cc->modelLabelSet="" cc->opPointLabelSet="")
+\t ("nmos1v" "pmos1v")
+\p > 
+\i w=deOpenCellView("sram_project" "inv" "schematic" "schematic" nil "r")
+\# Current Window: window(2)
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading simui.cxt 
+\o Loading hsm.cxt 
+\t window:2
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/inv_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/inv_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "inv" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(3)
+\t window:3
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/inv_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/inv_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand2" "schematic" "schematic" nil "r")
+\# Current Window: window(4)
+\t window:4
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/nand2_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/nand2_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand2" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(5)
+\t window:5
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/nand2_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/nand2_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand3" "schematic" "schematic" nil "r")
+\# Current Window: window(6)
+\t window:6
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/nand3_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/nand3_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "nand3" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(7)
+\t window:7
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/nand3_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/nand3_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "and3" "schematic" "schematic" nil "r")
+\# Current Window: window(8)
+\t window:8
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/and3_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/and3_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "and3" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(9)
+\t window:9
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/and3_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/and3_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "tg" "schematic" "schematic" nil "r")
+\# Current Window: window(10)
+\t window:10
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/tg_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/tg_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "tg" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(11)
+\t window:11
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/tg_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/tg_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bitcell" "schematic" "schematic" nil "r")
+\# Current Window: window(12)
+\t window:12
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/bitcell_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/bitcell_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bitcell" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(13)
+\t window:13
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/bitcell_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\# Memory report: using         479 MB, process size 2,314 MB at UTC 2026.11.24 03:33:12.152
+\o Saved to 'results/figures_white/bitcell_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "row_decoder" "schematic" "schematic" nil "r")
+\# Current Window: window(14)
+\t window:14
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/row_decoder_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/row_decoder_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "row_decoder" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(15)
+\t window:15
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/row_decoder_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/row_decoder_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_decoder" "schematic" "schematic" nil "r")
+\# Current Window: window(16)
+\t window:16
+\p > 
+\# Available memory:        458,911 MB at UTC 2026.11.24 03:33:13.085
+\# Memory report: Maximum memory size now 459,391 MB at UTC 2026.11.24 03:33:13.085
+\# Thread usage report: 69 active threads, active load 1.40 at UTC 2026.11.24 03:33:13.085
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/column_decoder_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/column_decoder_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_decoder" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(17)
+\t window:17
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/column_decoder_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/column_decoder_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "rw_control" "schematic" "schematic" nil "r")
+\# Current Window: window(18)
+\t window:18
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/rw_control_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/rw_control_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "rw_control" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(19)
+\t window:19
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/rw_control_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/rw_control_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "write_driver" "schematic" "schematic" nil "r")
+\# Current Window: window(20)
+\t window:20
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/write_driver_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/write_driver_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "write_driver" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(21)
+\t window:21
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/write_driver_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/write_driver_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_mux" "schematic" "schematic" nil "r")
+\# Current Window: window(22)
+\t window:22
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/column_mux_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/column_mux_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "column_mux" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(23)
+\t window:23
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/column_mux_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/column_mux_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge_unit" "schematic" "schematic" nil "r")
+\# Current Window: window(24)
+\t window:24
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/precharge_unit_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/precharge_unit_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge_unit" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(25)
+\t window:25
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/precharge_unit_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/precharge_unit_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge" "schematic" "schematic" nil "r")
+\# Current Window: window(26)
+\t window:26
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/precharge_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/precharge_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "precharge" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(27)
+\t window:27
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/precharge_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/precharge_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sense_amp" "schematic" "schematic" nil "r")
+\# Current Window: window(28)
+\t window:28
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/sense_amp_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/sense_amp_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sense_amp" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(29)
+\t window:29
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/sense_amp_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/sense_amp_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "read_latch" "schematic" "schematic" nil "r")
+\# Current Window: window(30)
+\t window:30
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/read_latch_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/read_latch_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "read_latch" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(31)
+\t window:31
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/read_latch_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/read_latch_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bit_array" "schematic" "schematic" nil "r")
+\# Current Window: window(32)
+\t window:32
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/bit_array_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/bit_array_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "bit_array" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(33)
+\t window:33
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/bit_array_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/bit_array_symbol.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sram_4x6" "schematic" "schematic" nil "r")
+\# Current Window: window(34)
+\t window:34
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/sram_4x6_schematic.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/sram_4x6_schematic.png'
+\t t
+\p > 
+\i w=deOpenCellView("sram_project" "sram_4x6" "symbol" "schematicSymbol" nil "r")
+\# Current Window: window(35)
+\t window:35
+\p > 
+\i hiExportImage(?fileName "/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/figures_white/sram_4x6_symbol.png" ?window w ?exportRegion 'entireDesign ?scaleFactor 4.0 ?bgColor "white" ?colorType 'biColor ?fgColor "black" ?windowProps list(list("drawGridOn" nil) list("drawAxesOn" nil)))
+\o Saved to 'results/figures_white/sram_4x6_symbol.png'
+\t t
+\p > 
+\i exit()
+\o 
+\# Current Window: window(34) Window cellview: sram_project:sram_4x6:schematic  Application: Schematics
+\# Current Window: window(33) Window cellview: sram_project:bit_array:symbol  Application: Symbol
+\# Current Window: window(32) Window cellview: sram_project:bit_array:schematic  Application: Schematics
+\# Current Window: window(31) Window cellview: sram_project:read_latch:symbol  Application: Symbol
+\# Current Window: window(30) Window cellview: sram_project:read_latch:schematic  Application: Schematics
+\# Current Window: window(29) Window cellview: sram_project:sense_amp:symbol  Application: Symbol
+\# Current Window: window(28) Window cellview: sram_project:sense_amp:schematic  Application: Schematics
+\# Current Window: window(27) Window cellview: sram_project:precharge:symbol  Application: Symbol
+\# Current Window: window(26) Window cellview: sram_project:precharge:schematic  Application: Schematics
+\# Current Window: window(25) Window cellview: sram_project:precharge_unit:symbol  Application: Symbol
+\# Current Window: window(24) Window cellview: sram_project:precharge_unit:schematic  Application: Schematics
+\# Current Window: window(23) Window cellview: sram_project:column_mux:symbol  Application: Symbol
+\# Current Window: window(22) Window cellview: sram_project:column_mux:schematic  Application: Schematics
+\# Current Window: window(21) Window cellview: sram_project:write_driver:symbol  Application: Symbol
+\# Current Window: window(20) Window cellview: sram_project:write_driver:schematic  Application: Schematics
+\# Current Window: window(19) Window cellview: sram_project:rw_control:symbol  Application: Symbol
+\# Current Window: window(18) Window cellview: sram_project:rw_control:schematic  Application: Schematics
+\# Current Window: window(17) Window cellview: sram_project:column_decoder:symbol  Application: Symbol
+\# Current Window: window(16) Window cellview: sram_project:column_decoder:schematic  Application: Schematics
+\# Current Window: window(15) Window cellview: sram_project:row_decoder:symbol  Application: Symbol
+\# Current Window: window(14) Window cellview: sram_project:row_decoder:schematic  Application: Schematics
+\# Current Window: window(13) Window cellview: sram_project:bitcell:symbol  Application: Symbol
+\# Current Window: window(12) Window cellview: sram_project:bitcell:schematic  Application: Schematics
+\# Current Window: window(11) Window cellview: sram_project:tg:symbol  Application: Symbol
+\# Current Window: window(10) Window cellview: sram_project:tg:schematic  Application: Schematics
+\# Current Window: window(9) Window cellview: sram_project:and3:symbol  Application: Symbol
+\# Current Window: window(8) Window cellview: sram_project:and3:schematic  Application: Schematics
+\# Current Window: window(7) Window cellview: sram_project:nand3:symbol  Application: Symbol
+\# Current Window: window(6) Window cellview: sram_project:nand3:schematic  Application: Schematics
+\# Current Window: window(5) Window cellview: sram_project:nand2:symbol  Application: Symbol
+\# Current Window: window(4) Window cellview: sram_project:nand2:schematic  Application: Schematics
+\# Current Window: window(3) Window cellview: sram_project:inv:symbol  Application: Symbol
+\# Current Window: window(2) Window cellview: sram_project:inv:schematic  Application: Schematics
+\# Lic Summary:
+\# [22:33:23.322938] Cdslmd servers: ece-itop-licsvr
+\# [22:33:23.322947] Feature usage summary:
+\# [22:33:23.322947] 111
+\# Memory report: on exit            516 MB, process size 2,400 MB at UTC 2026.11.24 03:33:23.847
+\# Memory report: peak usage         516 MB, process size 2,400 MB

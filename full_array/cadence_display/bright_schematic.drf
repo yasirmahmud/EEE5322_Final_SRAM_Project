@@ -1,0 +1,27 @@
+; Display resource file for the black-background report screenshots of schematics and symbols (Virtuoso Display Resource format).
+; Same packets as dfII/default.drf with brighter colours and thicker lines for wires, device bodies, pins and stroke-font labels.
+drDefineLineStyle(
+ ( display rpWire   7 (1 1 1) )
+ ( display rpBody   6 (1 1 1) )
+ ( display rpText   3 (1 1 1) )
+)
+drDefinePacket(
+ ( display wire      solid rpWire cyan      cyan      solid   )
+ ( display device    blank rpBody lime      lime      outline )
+ ( display pin       solid rpBody red       red       solid   )
+ ( display wireLbl     solid rpText cyan       cyan       outline )
+ ( display pinLbl      blank rpText red        red        outline )
+ ( display deviceLbl   blank rpText lime       lime       outline )
+ ( display instanceLbl blank rpText yellow     yellow     outline )
+ ( display text        blank rpText white      white      outline )
+ ( display annotate    blank rpText orange     orange     outline )
+ ( display annotate1   blank rpText magenta    magenta    outline )
+ ( display annotate2   blank rpText lime       lime       outline )
+ ( display annotate3   blank rpText cyan       cyan       outline )
+ ( display annotate4   blank rpText yellow     yellow     outline )
+ ( display annotate5   blank rpText white      white      outline )
+ ( display annotate6   blank rpText white      white      outline )
+ ( display annotate7   blank rpText red        red        outline )
+ ( display annotate8   blank rpText yellow     yellow     outline )
+ ( display annotate9   blank rpText lime       lime       outline )
+)

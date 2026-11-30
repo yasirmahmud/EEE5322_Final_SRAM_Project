@@ -1,0 +1,241 @@
+
+Spectre (R) Circuit Simulator
+Version 21.1.0.664.isr16 64bit -- 24 Feb 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: ymahmud   Host: ece-lnx-07   HostID: E30ABEE8   PID: 3974753
+Memory  available: 467.2807 GB  physical: 540.2090 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: AMD EPYC 7662 64-Core Processor
+        Socket: Processors [Frequency]
+        0:       0 [2000.0],  1 [3267.4],  2 [2000.0],  3 [2000.0],  4 [2000.0]
+                 5 [3268.8],  6 [3268.4],  7 [2000.0],  8 [3268.5],  9 [2000.0]
+                10 [3268.5], 11 [2000.0], 12 [3264.5], 13 [2000.0], 14 [3264.7]
+                15 [2000.0], 16 [3268.6], 17 [3268.6], 18 [2000.0], 19 [2000.0]
+                20 [2000.0], 21 [3268.6], 22 [2000.0], 23 [3268.5], 24 [3267.2]
+                25 [3267.3], 26 [2000.0], 27 [2000.0], 28 [3264.8], 29 [2000.0]
+                30 [2000.0], 31 [2000.0], 32 [2000.0], 33 [2000.0], 34 [2000.0]
+                35 [3267.3], 36 [2000.0], 37 [2000.0], 38 [2000.0], 39 [3267.3]
+                40 [3268.6], 41 [2000.0], 42 [3268.5], 43 [2000.0], 44 [2000.0]
+                45 [2000.0], 46 [3268.5], 47 [3268.5], 48 [3267.5], 49 [2000.0]
+                50 [2000.0], 51 [3267.4], 52 [3264.9], 53 [2000.0], 54 [3264.6]
+                55 [2000.0], 56 [3267.2], 57 [3267.4], 58 [2000.0], 59 [2000.0]
+                60 [2000.0], 61 [2000.0], 62 [3268.7], 63 [3268.8]
+        
+System load averages (1min, 5min, 15min) : 52.2 %, 50.8 %, 48.3 %
+HPC is enabled
+
+
+Simulating `/ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/netlists/array_extracted_tt_27.scs' on ece-lnx-07 at 10:32:26 PM, Mon Nov 23, 2026 (process id: 3974753).
+Current working directory: /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/array_extracted_tt_27
+Command line:
+    /apps/cds/spectre211/tools.lnx86/bin/spectre -64 +aps +mt=4  \
+        /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/netlists/array_extracted_tt_27.scs  \
+        -raw  \
+        /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/array_extracted_tt_27/psf  \
+        -format psfascii +log  \
+        /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/array_extracted_tt_27/spectre.log
+
+Licensing Information:
+[22:32:26.175497] Configured Lic search path (21.01-s002): 5280@ece-itop-licsvr.ece.ufl.edu
+
+Licensing Information:
+[22:32:26.042202] Periodic Lic check successful
+
+Loading /apps/cds/spectre211/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /apps/cds/spectre211/tools.lnx86/cmi/lib/64bit/5.0/libphilips_o_sh.so ...
+Loading /apps/cds/spectre211/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /apps/cds/spectre211/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /apps/cds/spectre211/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/netlists/array_extracted_tt_27.scs
+Reading file:  /apps/cds/spectre211/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /ecel/UFAD/ymahmud/vlsi_sram_project/Project Instruction Files/gpdk045_mos.scs
+Reading file:  /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/netlists/extracted_design.scs
+Time for NDB Parsing: CPU = 275.351 ms, elapsed = 436.645 ms.
+Time accumulated: CPU = 327.674 ms, elapsed = 436.647 ms.
+Peak resident memory used = 144 Mbytes.
+
+Reading link:  /apps/cds/spectre211/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /apps/cds/spectre211/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /apps/cds/spectre211/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /apps/cds/spectre211/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 112.391 ms, elapsed = 128.519 ms.
+Time accumulated: CPU = 440.158 ms, elapsed = 566.023 ms.
+Peak resident memory used = 157 Mbytes.
+
+
+Time for EDB Visiting: CPU = 16.816 ms, elapsed = 17.3631 ms.
+Time accumulated: CPU = 457.062 ms, elapsed = 583.471 ms.
+Peak resident memory used = 160 Mbytes.
+
+
+Global user options:
+               temp = 27
+            vabstol = 1e-07
+            iabstol = 1e-14
+               gmin = 1e-14
+             reltol = 0.001
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 534
+              bsim4 371   
+     bsource_2b273e 371   
+          capacitor 1     
+            vsource 11    
+
+Analysis and control statement inventory:
+               tran 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+
+Notice from spectre during initial setup.
+    APS enabled.
+
+Licensing Information:
+[22:32:27.031986] Periodic Lic check successful
+
+
+Notice from spectre.
+    Multithreading enabled: 4 threads in the system with 64 available processors.
+
+Time for parsing: CPU = 101.19 ms, elapsed = 55.619 ms.
+Time accumulated: CPU = 558.321 ms, elapsed = 639.759 ms.
+Peak resident memory used = 167 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 2, consider adding +mt=2 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+
+**************************************************
+Transient Analysis `tran': time = (0 s -> 13.4 us)
+**************************************************
+Trying `homotopy = gmin' for initial conditions.
+
+Notice from spectre during IC analysis, during transient analysis `tran'.
+    GminDC = 10 fS is large enough to noticeably affect the DC solution.
+        dV(Xchip.Xphysical.15) = -1.20878 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 515.241 ms, elapsed = 129.369 ms.
+
+Opening the PSFASCII file /ecel/UFAD/ymahmud/vlsi_sram_project/project_file/full_array/results/array_extracted_tt_27/psf/tran.tran.tran ...
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 13.4 us
+    step = 13.4 ns
+    maxstep = 500 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 1e-03
+    abstol(V) = 100 nV
+    abstol(I) = 10 fA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 10 fS
+    rabsshort = 1 mOhm
+
+
+Output and IC/nodeset summary:
+                 save   11      (voltage)
+
+
+Notice from spectre at time = 1.2205 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node Xchip.Xphysical.M197.n1.
+Notice from spectre at time = 7 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node Xchip.Xphysical.M292.n1.
+Notice from spectre at time = 7.5 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node Xchip.Xphysical.M292.n1.
+Notice from spectre at time = 8 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node Xchip.Xphysical.M292.n1.
+Notice from spectre at time = 8.5 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node Xchip.Xphysical.M292.n1.
+        Further occurrences of this notice will be suppressed.
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             141749
+
+Notice from spectre during transient analysis `tran'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+
+Maximum value achieved for any signal of each quantity: 
+V: V(Xchip.Xphysical.15) = 1.235 V
+I: I(VDD:p) = 492.8 uA
+If your circuit contains signals of the same quantity that are vastly different in size (such as high voltage circuitry combined with low voltage control circuitry), you should consider specifying global option `bin_relref=yes'.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Post-Transient Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   -   To further speed up simulation, consider
+          add ++aps on command line
+   -   Non-default settings that could significantly slow down simulation
+          maxstep = 500 ps, default 268 ns
+          abstol(V) = 100 nV, default 1 uV
+          abstol(I) = 10 fA, default 1 pA
+          gmin = 10 fS, default 1 pS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+During simulation, the CPU load for active processors is :
+         0 (89.1 %)      1 (82.0 %)      2 (18.4 %)      3 (3.5 %)
+         4 (95.0 %)      5 (100.0 %)     6 (1.2 %)       7 (6.5 %)
+         8 (88.3 %)      9 (2.1 %)      10 (100.0 %)    11 (3.3 %)
+        12 (76.3 %)     13 (1.9 %)      14 (100.0 %)    15 (2.1 %)
+        16 (99.0 %)     17 (97.8 %)     18 (3.0 %)      19 (3.3 %)
+        20 (52.1 %)     21 (32.2 %)     22 (8.4 %)      23 (100.0 %)
+        24 (98.5 %)     25 (100.0 %)    27 (2.3 %)      28 (36.7 %)
+        29 (99.0 %)     30 (6.8 %)      31 (4.7 %)      32 (73.4 %)
+        33 (26.2 %)     34 (2.9 %)      35 (100.0 %)    36 (88.3 %)
+        38 (2.0 %)      39 (100.0 %)    40 (84.7 %)     41 (2.2 %)
+        42 (100.0 %)    43 (2.6 %)      45 (1.1 %)      46 (100.0 %)
+        47 (100.0 %)    48 (51.5 %)     49 (4.4 %)      50 (33.7 %)
+        51 (100.0 %)    52 (100.0 %)    53 (2.1 %)      54 (100.0 %)
+        55 (2.9 %)      56 (41.9 %)     57 (45.7 %)     58 (99.6 %)
+        59 (1.8 %)      60 (46.0 %)     61 (47.8 %)     62 (46.0 %)
+        63 (54.0 %)     
+        Total: 3076.7%
+Initial condition solution time: CPU = 517.719 ms, elapsed = 130.186 ms.
+Intrinsic tran analysis time:    CPU = 235.474 s, elapsed = 58.9767 s.
+Total time required for tran analysis `tran': CPU = 236.007 s (3m  56.0s), elapsed = 59.1113 s, util. = 399%.
+Time accumulated: CPU = 236.6 s (3m  56.6s), elapsed = 59.7604 s.
+Peak resident memory used = 174 Mbytes.
+
+
+Notice from spectre.
+    17569 notices suppressed.
+
+Licensing Information:
+Lic Summary:
+[22:33:26.158746] Cdslmd servers:5280@ece-itop-licsvr.ece.ufl.edu
+[22:33:26.158762] Feature usage summary:
+[22:33:26.158763] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (10:33:26 PM, Mon Nov 23, 2026):
+Time used: CPU = 237 s (3m  56.6s), elapsed = 59.8 s, util. = 396%.
+Time spent in licensing: elapsed = 46.2 ms.
+Peak memory used = 174 Mbytes.
+Simulation started at: 10:32:26 PM, Mon Nov 23, 2026, ended at: 10:33:26 PM, Mon Nov 23, 2026, with elapsed time (wall clock): 59.8 s.
+spectre completes with 0 errors, 0 warnings, and 12 notices.
